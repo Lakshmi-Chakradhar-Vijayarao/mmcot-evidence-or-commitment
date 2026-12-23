@@ -1,0 +1,317 @@
+{
+ "base": {
+  "pipeline_acc": 85.94671068144305,
+  "paper_w_o_two_stage": 82.62,
+  "seeds": {
+   "0": {
+    "val_best": 87.10209856165999,
+    "best_epoch": 20,
+    "test_acc": 88.25748644187692,
+    "delta_vs_pipeline": 2.31077576043386,
+    "excluded_failed_training": false,
+    "val_hist": [
+     {
+      "epoch": 2,
+      "val_acc": 80.09903324687573
+     },
+     {
+      "epoch": 4,
+      "val_acc": 82.99929261966518
+     },
+     {
+      "epoch": 6,
+      "val_acc": 84.79132280122612
+     },
+     {
+      "epoch": 8,
+      "val_acc": 85.47512379155859
+     },
+     {
+      "epoch": 10,
+      "val_acc": 86.74840839424664
+     },
+     {
+      "epoch": 12,
+      "val_acc": 86.9134638057062
+     },
+     {
+      "epoch": 14,
+      "val_acc": 86.74840839424664
+     },
+     {
+      "epoch": 16,
+      "val_acc": 86.79556708323508
+     },
+     {
+      "epoch": 18,
+      "val_acc": 87.07851921716576
+     },
+     {
+      "epoch": 20,
+      "val_acc": 87.10209856165999
+     }
+    ],
+    "sessions": [
+     {
+      "status": "done",
+      "seconds": 22838.475590467453,
+      "peak_gib": 10.465016841888428,
+      "bs": 8,
+      "accum": 1,
+      "grad_ckpt": false,
+      "gpu": "Tesla T4"
+     }
+    ]
+   },
+   "1": {
+    "val_best": 86.96062249469465,
+    "best_epoch": 14,
+    "test_acc": 87.8330582409809,
+    "delta_vs_pipeline": 1.886347559537845,
+    "excluded_failed_training": false,
+    "val_hist": [
+     {
+      "epoch": 2,
+      "val_acc": 81.08936571563311
+     },
+     {
+      "epoch": 4,
+      "val_acc": 83.91888705493987
+     },
+     {
+      "epoch": 6,
+      "val_acc": 85.33364772459325
+     },
+     {
+      "epoch": 8,
+      "val_acc": 86.15892478189107
+     },
+     {
+      "epoch": 10,
+      "val_acc": 86.18250412638528
+     },
+     {
+      "epoch": 12,
+      "val_acc": 86.63051167177552
+     },
+     {
+      "epoch": 14,
+      "val_acc": 86.96062249469465
+     },
+     {
+      "epoch": 16,
+      "val_acc": 86.86630511671775
+     },
+     {
+      "epoch": 18,
+      "val_acc": 86.67767036076397
+     },
+     {
+      "epoch": 20,
+      "val_acc": 86.79556708323508
+     }
+    ],
+    "sessions": [
+     {
+      "status": "done",
+      "seconds": 21473.32327413559,
+      "peak_gib": 10.450796604156494,
+      "bs": 8,
+      "accum": 1,
+      "grad_ckpt": false,
+      "gpu": "Tesla T4"
+     }
+    ]
+   },
+   "2": {
+    "val_best": 87.17283659514266,
+    "best_epoch": 18,
+    "test_acc": 87.97453430794624,
+    "delta_vs_pipeline": 2.0278236265031833,
+    "excluded_failed_training": false,
+    "val_hist": [
+     {
+      "epoch": 2,
+      "val_acc": 80.09903324687573
+     },
+     {
+      "epoch": 4,
+      "val_acc": 84.22541853336477
+     },
+     {
+      "epoch": 6,
+      "val_acc": 84.60268804527234
+     },
+     {
+      "epoch": 8,
+      "val_acc": 86.04102805941994
+     },
+     {
+      "epoch": 10,
+      "val_acc": 86.65409101626975
+     },
+     {
+      "epoch": 12,
+      "val_acc": 86.44187691582174
+     },
+     {
+      "epoch": 14,
+      "val_acc": 87.07851921716576
+     },
+     {
+      "epoch": 16,
+      "val_acc": 86.98420183918887
+     },
+     {
+      "epoch": 18,
+      "val_acc": 87.17283659514266
+     },
+     {
+      "epoch": 20,
+      "val_acc": 87.12567790615421
+     }
+    ],
+    "sessions": [
+     {
+      "status": "done",
+      "seconds": 21550.98504757881,
+      "peak_gib": 10.46846628189087,
+      "bs": 8,
+      "accum": 1,
+      "grad_ckpt": false,
+      "gpu": "Tesla T4"
+     }
+    ]
+   }
+  },
+  "H10": {
+   "delta": 2.0749823154916287,
+   "ci_skill": [
+    0.40778572967648496,
+    4.031974480079996
+   ],
+   "p_cluster_perm": 0.0136,
+   "label": "no detectable rationale benefit (direct answer within 1 pp of, or above, the pipeline)",
+   "direct_acc_mean": 88.02169299693469,
+   "seed_sd": 0.21610826196443575
+  }
+ },
+ "large": {
+  "pipeline_acc": 90.45036547983966,
+  "paper_w_o_two_stage": 84.56,
+  "seeds": {
+   "0": {
+    "val_best": 89.01202546569206,
+    "best_epoch": 20,
+    "test_acc": 90.00235793444942,
+    "delta_vs_pipeline": -0.4480075453902382,
+    "excluded_failed_training": false,
+    "val_hist": [
+     {
+      "epoch": 2,
+      "val_acc": 85.71091723650083
+     },
+     {
+      "epoch": 4,
+      "val_acc": 86.32398019335062
+     },
+     {
+      "epoch": 6,
+      "val_acc": 87.17283659514266
+     },
+     {
+      "epoch": 8,
+      "val_acc": 87.71516151850979
+     },
+     {
+      "epoch": 10,
+      "val_acc": 88.35180381985381
+     },
+     {
+      "epoch": 12,
+      "val_acc": 88.89412874322093
+     },
+     {
+      "epoch": 14,
+      "val_acc": 88.42254185333648
+     },
+     {
+      "epoch": 16,
+      "val_acc": 88.68191464277292
+     },
+     {
+      "epoch": 18,
+      "val_acc": 88.98844612119782
+     },
+     {
+      "epoch": 20,
+      "val_acc": 89.01202546569206
+     }
+    ],
+    "sessions": [
+     {
+      "status": "paused",
+      "seconds": 36028.22181010246,
+      "peak_gib": 12.294598579406738,
+      "bs": 2,
+      "accum": 4,
+      "grad_ckpt": true,
+      "gpu": "Tesla T4"
+     },
+     {
+      "status": "paused",
+      "seconds": 36077.77386879921,
+      "peak_gib": 12.294598579406738,
+      "bs": 2,
+      "accum": 4,
+      "grad_ckpt": true,
+      "gpu": "Tesla T4"
+     },
+     {
+      "status": "done",
+      "seconds": 17417.71562242508,
+      "peak_gib": 12.294598579406738,
+      "bs": 2,
+      "accum": 4,
+      "grad_ckpt": true,
+      "gpu": "Tesla T4"
+     }
+    ]
+   }
+  },
+  "H10": {
+   "delta": -0.4480075453902382,
+   "ci_skill": [
+    -1.5576844586602694,
+    0.6058221447165333
+   ],
+   "p_cluster_perm": 0.4572,
+   "label": "no detectable rationale benefit (direct answer within 1 pp of, or above, the pipeline)",
+   "direct_acc_mean": 90.00235793444942,
+   "seed_sd": null
+  }
+ },
+ "secondary_20_vs_10_epochs_base": {
+  "0": {
+   "delta": 1.2732846026880453,
+   "ci_skill": [
+    0.5951767304860088,
+    2.0727151451748593
+   ]
+  },
+  "1": {
+   "delta": 1.0374911577458146,
+   "ci_skill": [
+    0.3854906601841205,
+    1.766410485163137
+   ]
+  },
+  "2": {
+   "delta": 1.4619193586418298,
+   "ci_skill": [
+    0.570968657177708,
+    2.5320395990591726
+   ]
+  }
+ }
+}

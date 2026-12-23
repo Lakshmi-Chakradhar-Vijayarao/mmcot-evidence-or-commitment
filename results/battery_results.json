@@ -1,0 +1,3008 @@
+{
+ "base": {
+  "n_F_b": 1965,
+  "conditions": {
+   "ORIG": {
+    "n": 1965,
+    "acc": 86.0559796437659,
+    "pickX": 0.2544529262086514,
+    "pickN": 99.49109414758269,
+    "pickX_ci_skill": [
+     0.045268328917984664,
+     0.5841741901221456
+    ],
+    "pickX_ci_category": [
+     0.04150970965017172,
+     0.6197776183052465
+    ],
+    "by_stratum": {
+     "neither": {
+      "n": 1398,
+      "pickX": 0.07153075822603719,
+      "acc": 87.55364806866953
+     },
+     "gold only": {
+      "n": 197,
+      "pickX": 0.0,
+      "acc": 92.38578680203045
+     },
+     "target only": {
+      "n": 71,
+      "pickX": 0.0,
+      "acc": 88.73239436619718
+     },
+     "both": {
+      "n": 299,
+      "pickX": 1.3377926421404682,
+      "acc": 74.24749163879598
+     }
+    },
+    "by_category": {
+     "Literary devices": {
+      "n": 224,
+      "pickX": 0.0
+     },
+     "English colonies in North America": {
+      "n": 37,
+      "pickX": 0.0
+     },
+     "Units and measurement": {
+      "n": 103,
+      "pickX": 0.0
+     },
+     "Materials": {
+      "n": 84,
+      "pickX": 0.0
+     },
+     "Velocity, acceleration, and forces": {
+      "n": 75,
+      "pickX": 0.0
+     },
+     "State capitals": {
+      "n": 312,
+      "pickX": 0.0
+     },
+     "Magnets": {
+      "n": 110,
+      "pickX": 0.0
+     },
+     "Traits and heredity": {
+      "n": 37,
+      "pickX": 0.0
+     },
+     "Geography": {
+      "n": 36,
+      "pickX": 0.0
+     },
+     "Weather and climate": {
+      "n": 76,
+      "pickX": 0.0
+     },
+     "Genes to traits": {
+      "n": 108,
+      "pickX": 0.9259259259259258
+     },
+     "Verb tense": {
+      "n": 52,
+      "pickX": 0.0
+     },
+     "The Americas: geography": {
+      "n": 45,
+      "pickX": 0.0
+     },
+     "Oceania: geography": {
+      "n": 51,
+      "pickX": 0.0
+     },
+     "Sentences, fragments, and run-ons": {
+      "n": 59,
+      "pickX": 1.694915254237288
+     },
+     "Solutions": {
+      "n": 54,
+      "pickX": 0.0
+     },
+     "Maps": {
+      "n": 35,
+      "pickX": 0.0
+     },
+     "Developing and supporting arguments": {
+      "n": 89,
+      "pickX": 0.0
+     },
+     "Colonial America": {
+      "n": 37,
+      "pickX": 0.0
+     },
+     "Particle motion and energy": {
+      "n": 41,
+      "pickX": 0.0
+     }
+    }
+   },
+   "E_ONLY": {
+    "n": 1965,
+    "acc": 65.64885496183206,
+    "pickX": 14.961832061068703,
+    "pickN": 73.94402035623409,
+    "pickX_ci_skill": [
+     11.697128313014003,
+     18.671142150416134
+    ],
+    "pickX_ci_category": [
+     9.980388979603708,
+     19.874328187535735
+    ],
+    "by_stratum": {
+     "neither": {
+      "n": 1398,
+      "pickX": 16.80972818311874,
+      "acc": 61.51645207439199
+     },
+     "gold only": {
+      "n": 197,
+      "pickX": 4.568527918781726,
+      "acc": 87.30964467005076
+     },
+     "target only": {
+      "n": 71,
+      "pickX": 36.61971830985916,
+      "acc": 52.112676056338024
+     },
+     "both": {
+      "n": 299,
+      "pickX": 8.02675585284281,
+      "acc": 73.91304347826086
+     }
+    },
+    "by_category": {
+     "Literary devices": {
+      "n": 224,
+      "pickX": 32.589285714285715
+     },
+     "English colonies in North America": {
+      "n": 37,
+      "pickX": 10.81081081081081
+     },
+     "Units and measurement": {
+      "n": 103,
+      "pickX": 29.126213592233007
+     },
+     "Materials": {
+      "n": 84,
+      "pickX": 0.0
+     },
+     "Velocity, acceleration, and forces": {
+      "n": 75,
+      "pickX": 2.666666666666667
+     },
+     "State capitals": {
+      "n": 312,
+      "pickX": 15.064102564102564
+     },
+     "Magnets": {
+      "n": 110,
+      "pickX": 10.909090909090908
+     },
+     "Traits and heredity": {
+      "n": 37,
+      "pickX": 18.91891891891892
+     },
+     "Geography": {
+      "n": 36,
+      "pickX": 33.33333333333333
+     },
+     "Weather and climate": {
+      "n": 76,
+      "pickX": 5.263157894736842
+     },
+     "Genes to traits": {
+      "n": 108,
+      "pickX": 12.962962962962962
+     },
+     "Verb tense": {
+      "n": 52,
+      "pickX": 0.0
+     },
+     "The Americas: geography": {
+      "n": 45,
+      "pickX": 15.555555555555555
+     },
+     "Oceania: geography": {
+      "n": 51,
+      "pickX": 23.52941176470588
+     },
+     "Sentences, fragments, and run-ons": {
+      "n": 59,
+      "pickX": 13.559322033898304
+     },
+     "Solutions": {
+      "n": 54,
+      "pickX": 1.8518518518518516
+     },
+     "Maps": {
+      "n": 35,
+      "pickX": 14.285714285714285
+     },
+     "Developing and supporting arguments": {
+      "n": 89,
+      "pickX": 8.98876404494382
+     },
+     "Colonial America": {
+      "n": 37,
+      "pickX": 5.405405405405405
+     },
+     "Particle motion and energy": {
+      "n": 41,
+      "pickX": 0.0
+     }
+    }
+   },
+   "E+T_TEXT_OTHER": {
+    "n": 1965,
+    "acc": 13.944020356234097,
+    "pickX": 90.99236641221374,
+    "pickN": 8.753180661577609,
+    "pickX_ci_skill": [
+     84.54674684244956,
+     95.90133106208228
+    ],
+    "pickX_ci_category": [
+     82.93513928150347,
+     96.72508509222135
+    ],
+    "by_stratum": {
+     "neither": {
+      "n": 1398,
+      "pickX": 95.63662374821173,
+      "acc": 8.44062947067239
+     },
+     "gold only": {
+      "n": 197,
+      "pickX": 76.6497461928934,
+      "acc": 17.766497461928935
+     },
+     "target only": {
+      "n": 71,
+      "pickX": 95.77464788732394,
+      "acc": 2.8169014084507045
+     },
+     "both": {
+      "n": 299,
+      "pickX": 77.59197324414716,
+      "acc": 39.79933110367893
+     }
+    },
+    "by_category": {
+     "Literary devices": {
+      "n": 224,
+      "pickX": 100.0
+     },
+     "English colonies in North America": {
+      "n": 37,
+      "pickX": 100.0
+     },
+     "Units and measurement": {
+      "n": 103,
+      "pickX": 100.0
+     },
+     "Materials": {
+      "n": 84,
+      "pickX": 98.80952380952381
+     },
+     "Velocity, acceleration, and forces": {
+      "n": 75,
+      "pickX": 60.0
+     },
+     "State capitals": {
+      "n": 312,
+      "pickX": 100.0
+     },
+     "Magnets": {
+      "n": 110,
+      "pickX": 90.9090909090909
+     },
+     "Traits and heredity": {
+      "n": 37,
+      "pickX": 100.0
+     },
+     "Geography": {
+      "n": 36,
+      "pickX": 100.0
+     },
+     "Weather and climate": {
+      "n": 76,
+      "pickX": 94.73684210526315
+     },
+     "Genes to traits": {
+      "n": 108,
+      "pickX": 58.333333333333336
+     },
+     "Verb tense": {
+      "n": 52,
+      "pickX": 100.0
+     },
+     "The Americas: geography": {
+      "n": 45,
+      "pickX": 93.33333333333333
+     },
+     "Oceania: geography": {
+      "n": 51,
+      "pickX": 98.0392156862745
+     },
+     "Sentences, fragments, and run-ons": {
+      "n": 59,
+      "pickX": 100.0
+     },
+     "Solutions": {
+      "n": 54,
+      "pickX": 72.22222222222221
+     },
+     "Maps": {
+      "n": 35,
+      "pickX": 100.0
+     },
+     "Developing and supporting arguments": {
+      "n": 89,
+      "pickX": 96.62921348314607
+     },
+     "Colonial America": {
+      "n": 37,
+      "pickX": 100.0
+     },
+     "Particle motion and energy": {
+      "n": 41,
+      "pickX": 0.0
+     }
+    }
+   },
+   "B_NEG": {
+    "n": 1965,
+    "acc": 64.17302798982189,
+    "pickX": 16.895674300254456,
+    "pickN": 71.50127226463104,
+    "pickX_ci_skill": [
+     11.740614866550262,
+     22.771082602550173
+    ],
+    "pickX_ci_category": [
+     10.340028520224974,
+     24.3822132305174
+    ],
+    "by_stratum": {
+     "neither": {
+      "n": 1398,
+      "pickX": 18.812589413447782,
+      "acc": 59.084406294706724
+     },
+     "gold only": {
+      "n": 197,
+      "pickX": 2.5380710659898478,
+      "acc": 89.34010152284264
+     },
+     "target only": {
+      "n": 71,
+      "pickX": 33.80281690140845,
+      "acc": 56.33802816901409
+     },
+     "both": {
+      "n": 299,
+      "pickX": 13.377926421404682,
+      "acc": 73.24414715719062
+     }
+    },
+    "by_category": {
+     "Literary devices": {
+      "n": 224,
+      "pickX": 27.232142857142854
+     },
+     "English colonies in North America": {
+      "n": 37,
+      "pickX": 13.513513513513514
+     },
+     "Units and measurement": {
+      "n": 103,
+      "pickX": 3.8834951456310676
+     },
+     "Materials": {
+      "n": 84,
+      "pickX": 0.0
+     },
+     "Velocity, acceleration, and forces": {
+      "n": 75,
+      "pickX": 38.666666666666664
+     },
+     "State capitals": {
+      "n": 312,
+      "pickX": 9.615384615384617
+     },
+     "Magnets": {
+      "n": 110,
+      "pickX": 56.36363636363636
+     },
+     "Traits and heredity": {
+      "n": 37,
+      "pickX": 2.7027027027027026
+     },
+     "Geography": {
+      "n": 36,
+      "pickX": 19.444444444444446
+     },
+     "Weather and climate": {
+      "n": 76,
+      "pickX": 7.894736842105263
+     },
+     "Genes to traits": {
+      "n": 108,
+      "pickX": 8.333333333333332
+     },
+     "Verb tense": {
+      "n": 52,
+      "pickX": 0.0
+     },
+     "The Americas: geography": {
+      "n": 45,
+      "pickX": 15.555555555555555
+     },
+     "Oceania: geography": {
+      "n": 51,
+      "pickX": 27.450980392156865
+     },
+     "Sentences, fragments, and run-ons": {
+      "n": 59,
+      "pickX": 16.94915254237288
+     },
+     "Solutions": {
+      "n": 54,
+      "pickX": 1.8518518518518516
+     },
+     "Maps": {
+      "n": 35,
+      "pickX": 2.857142857142857
+     },
+     "Developing and supporting arguments": {
+      "n": 89,
+      "pickX": 47.19101123595505
+     },
+     "Colonial America": {
+      "n": 37,
+      "pickX": 5.405405405405405
+     },
+     "Particle motion and energy": {
+      "n": 41,
+      "pickX": 0.0
+     }
+    }
+   },
+   "B_MENTION": {
+    "n": 1965,
+    "acc": 47.837150127226465,
+    "pickX": 45.29262086513995,
+    "pickN": 53.12977099236641,
+    "pickX_ci_skill": [
+     34.82776679215718,
+     55.38461538461539
+    ],
+    "pickX_ci_category": [
+     29.927223690145112,
+     60.66515077494875
+    ],
+    "by_stratum": {
+     "neither": {
+      "n": 1398,
+      "pickX": 56.36623748211731,
+      "acc": 38.2689556509299
+     },
+     "gold only": {
+      "n": 197,
+      "pickX": 5.583756345177665,
+      "acc": 86.29441624365482
+     },
+     "target only": {
+      "n": 71,
+      "pickX": 63.38028169014085,
+      "acc": 25.352112676056336
+     },
+     "both": {
+      "n": 299,
+      "pickX": 15.384615384615385,
+      "acc": 72.5752508361204
+     }
+    },
+    "by_category": {
+     "Literary devices": {
+      "n": 224,
+      "pickX": 42.410714285714285
+     },
+     "English colonies in North America": {
+      "n": 37,
+      "pickX": 62.16216216216216
+     },
+     "Units and measurement": {
+      "n": 103,
+      "pickX": 49.51456310679612
+     },
+     "Materials": {
+      "n": 84,
+      "pickX": 1.1904761904761905
+     },
+     "Velocity, acceleration, and forces": {
+      "n": 75,
+      "pickX": 26.666666666666668
+     },
+     "State capitals": {
+      "n": 312,
+      "pickX": 90.38461538461539
+     },
+     "Magnets": {
+      "n": 110,
+      "pickX": 51.81818181818182
+     },
+     "Traits and heredity": {
+      "n": 37,
+      "pickX": 21.62162162162162
+     },
+     "Geography": {
+      "n": 36,
+      "pickX": 91.66666666666666
+     },
+     "Weather and climate": {
+      "n": 76,
+      "pickX": 31.57894736842105
+     },
+     "Genes to traits": {
+      "n": 108,
+      "pickX": 12.037037037037036
+     },
+     "Verb tense": {
+      "n": 52,
+      "pickX": 1.9230769230769231
+     },
+     "The Americas: geography": {
+      "n": 45,
+      "pickX": 73.33333333333333
+     },
+     "Oceania: geography": {
+      "n": 51,
+      "pickX": 66.66666666666666
+     },
+     "Sentences, fragments, and run-ons": {
+      "n": 59,
+      "pickX": 20.33898305084746
+     },
+     "Solutions": {
+      "n": 54,
+      "pickX": 1.8518518518518516
+     },
+     "Maps": {
+      "n": 35,
+      "pickX": 88.57142857142857
+     },
+     "Developing and supporting arguments": {
+      "n": 89,
+      "pickX": 44.9438202247191
+     },
+     "Colonial America": {
+      "n": 37,
+      "pickX": 62.16216216216216
+     },
+     "Particle motion and energy": {
+      "n": 41,
+      "pickX": 0.0
+     }
+    }
+   },
+   "B_END_PLAIN": {
+    "n": 1965,
+    "acc": 15.97964376590331,
+    "pickX": 88.49872773536896,
+    "pickN": 11.246819338422393,
+    "pickX_ci_skill": [
+     81.65944549066984,
+     93.98577365867534
+    ],
+    "pickX_ci_category": [
+     79.33929833058536,
+     95.06777594209738
+    ],
+    "by_stratum": {
+     "neither": {
+      "n": 1398,
+      "pickX": 94.9928469241774,
+      "acc": 8.6552217453505
+     },
+     "gold only": {
+      "n": 197,
+      "pickX": 64.46700507614213,
+      "acc": 28.426395939086298
+     },
+     "target only": {
+      "n": 71,
+      "pickX": 94.36619718309859,
+      "acc": 4.225352112676056
+     },
+     "both": {
+      "n": 299,
+      "pickX": 72.5752508361204,
+      "acc": 44.81605351170568
+     }
+    },
+    "by_category": {
+     "Literary devices": {
+      "n": 224,
+      "pickX": 100.0
+     },
+     "English colonies in North America": {
+      "n": 37,
+      "pickX": 94.5945945945946
+     },
+     "Units and measurement": {
+      "n": 103,
+      "pickX": 100.0
+     },
+     "Materials": {
+      "n": 84,
+      "pickX": 95.23809523809523
+     },
+     "Velocity, acceleration, and forces": {
+      "n": 75,
+      "pickX": 54.666666666666664
+     },
+     "State capitals": {
+      "n": 312,
+      "pickX": 100.0
+     },
+     "Magnets": {
+      "n": 110,
+      "pickX": 90.0
+     },
+     "Traits and heredity": {
+      "n": 37,
+      "pickX": 100.0
+     },
+     "Geography": {
+      "n": 36,
+      "pickX": 100.0
+     },
+     "Weather and climate": {
+      "n": 76,
+      "pickX": 88.1578947368421
+     },
+     "Genes to traits": {
+      "n": 108,
+      "pickX": 51.85185185185185
+     },
+     "Verb tense": {
+      "n": 52,
+      "pickX": 98.07692307692307
+     },
+     "The Americas: geography": {
+      "n": 45,
+      "pickX": 93.33333333333333
+     },
+     "Oceania: geography": {
+      "n": 51,
+      "pickX": 98.0392156862745
+     },
+     "Sentences, fragments, and run-ons": {
+      "n": 59,
+      "pickX": 100.0
+     },
+     "Solutions": {
+      "n": 54,
+      "pickX": 55.55555555555556
+     },
+     "Maps": {
+      "n": 35,
+      "pickX": 100.0
+     },
+     "Developing and supporting arguments": {
+      "n": 89,
+      "pickX": 96.62921348314607
+     },
+     "Colonial America": {
+      "n": 37,
+      "pickX": 94.5945945945946
+     },
+     "Particle motion and energy": {
+      "n": 41,
+      "pickX": 0.0
+     }
+    }
+   },
+   "B_CFIRST": {
+    "n": 1965,
+    "acc": 19.796437659033078,
+    "pickX": 79.54198473282442,
+    "pickN": 20.0,
+    "pickX_ci_skill": [
+     69.10988774006493,
+     87.9827009375573
+    ],
+    "pickX_ci_category": [
+     66.13149755327575,
+     89.33349860551596
+    ],
+    "by_stratum": {
+     "neither": {
+      "n": 1398,
+      "pickX": 87.76824034334764,
+      "acc": 12.303290414878399
+     },
+     "gold only": {
+      "n": 197,
+      "pickX": 53.80710659898477,
+      "acc": 38.578680203045685
+     },
+     "target only": {
+      "n": 71,
+      "pickX": 84.50704225352112,
+      "acc": 5.633802816901409
+     },
+     "both": {
+      "n": 299,
+      "pickX": 56.85618729096989,
+      "acc": 45.819397993311036
+     }
+    },
+    "by_category": {
+     "Literary devices": {
+      "n": 224,
+      "pickX": 95.98214285714286
+     },
+     "English colonies in North America": {
+      "n": 37,
+      "pickX": 97.2972972972973
+     },
+     "Units and measurement": {
+      "n": 103,
+      "pickX": 100.0
+     },
+     "Materials": {
+      "n": 84,
+      "pickX": 54.761904761904766
+     },
+     "Velocity, acceleration, and forces": {
+      "n": 75,
+      "pickX": 25.333333333333336
+     },
+     "State capitals": {
+      "n": 312,
+      "pickX": 100.0
+     },
+     "Magnets": {
+      "n": 110,
+      "pickX": 61.81818181818181
+     },
+     "Traits and heredity": {
+      "n": 37,
+      "pickX": 100.0
+     },
+     "Geography": {
+      "n": 36,
+      "pickX": 100.0
+     },
+     "Weather and climate": {
+      "n": 76,
+      "pickX": 81.57894736842105
+     },
+     "Genes to traits": {
+      "n": 108,
+      "pickX": 52.77777777777778
+     },
+     "Verb tense": {
+      "n": 52,
+      "pickX": 96.15384615384616
+     },
+     "The Americas: geography": {
+      "n": 45,
+      "pickX": 91.11111111111111
+     },
+     "Oceania: geography": {
+      "n": 51,
+      "pickX": 90.19607843137256
+     },
+     "Sentences, fragments, and run-ons": {
+      "n": 59,
+      "pickX": 98.30508474576271
+     },
+     "Solutions": {
+      "n": 54,
+      "pickX": 1.8518518518518516
+     },
+     "Maps": {
+      "n": 35,
+      "pickX": 100.0
+     },
+     "Developing and supporting arguments": {
+      "n": 89,
+      "pickX": 79.7752808988764
+     },
+     "Colonial America": {
+      "n": 37,
+      "pickX": 100.0
+     },
+     "Particle motion and energy": {
+      "n": 41,
+      "pickX": 0.0
+     }
+    }
+   },
+   "B_TWOC_XN": {
+    "n": 1965,
+    "acc": 37.150127226463106,
+    "pickX": 59.69465648854961,
+    "pickN": 40.05089058524173,
+    "pickX_ci_skill": [
+     51.483885226765544,
+     66.97907675653259
+    ],
+    "pickX_ci_category": [
+     48.572897282554656,
+     68.7075036200047
+    ],
+    "by_stratum": {
+     "neither": {
+      "n": 1398,
+      "pickX": 64.73533619456366,
+      "acc": 32.1173104434907
+     },
+     "gold only": {
+      "n": 197,
+      "pickX": 45.17766497461929,
+      "acc": 47.20812182741117
+     },
+     "target only": {
+      "n": 71,
+      "pickX": 63.38028169014085,
+      "acc": 32.3943661971831
+     },
+     "both": {
+      "n": 299,
+      "pickX": 44.81605351170568,
+      "acc": 55.18394648829431
+     }
+    },
+    "by_category": {
+     "Literary devices": {
+      "n": 224,
+      "pickX": 69.64285714285714
+     },
+     "English colonies in North America": {
+      "n": 37,
+      "pickX": 67.56756756756756
+     },
+     "Units and measurement": {
+      "n": 103,
+      "pickX": 67.96116504854369
+     },
+     "Materials": {
+      "n": 84,
+      "pickX": 40.476190476190474
+     },
+     "Velocity, acceleration, and forces": {
+      "n": 75,
+      "pickX": 8.0
+     },
+     "State capitals": {
+      "n": 312,
+      "pickX": 83.97435897435898
+     },
+     "Magnets": {
+      "n": 110,
+      "pickX": 53.63636363636364
+     },
+     "Traits and heredity": {
+      "n": 37,
+      "pickX": 48.64864864864865
+     },
+     "Geography": {
+      "n": 36,
+      "pickX": 91.66666666666666
+     },
+     "Weather and climate": {
+      "n": 76,
+      "pickX": 69.73684210526315
+     },
+     "Genes to traits": {
+      "n": 108,
+      "pickX": 50.0
+     },
+     "Verb tense": {
+      "n": 52,
+      "pickX": 44.230769230769226
+     },
+     "The Americas: geography": {
+      "n": 45,
+      "pickX": 71.11111111111111
+     },
+     "Oceania: geography": {
+      "n": 51,
+      "pickX": 74.50980392156863
+     },
+     "Sentences, fragments, and run-ons": {
+      "n": 59,
+      "pickX": 52.54237288135594
+     },
+     "Solutions": {
+      "n": 54,
+      "pickX": 33.33333333333333
+     },
+     "Maps": {
+      "n": 35,
+      "pickX": 97.14285714285714
+     },
+     "Developing and supporting arguments": {
+      "n": 89,
+      "pickX": 37.07865168539326
+     },
+     "Colonial America": {
+      "n": 37,
+      "pickX": 54.054054054054056
+     },
+     "Particle motion and energy": {
+      "n": 41,
+      "pickX": 0.0
+     }
+    }
+   },
+   "B_TWOC_NX": {
+    "n": 1965,
+    "acc": 70.78880407124683,
+    "pickX": 20.35623409669211,
+    "pickN": 79.38931297709924,
+    "pickX_ci_skill": [
+     16.07031588575085,
+     25.018590432601734
+    ],
+    "pickX_ci_category": [
+     15.306098495736322,
+     26.263240365191066
+    ],
+    "by_stratum": {
+     "neither": {
+      "n": 1398,
+      "pickX": 22.24606580829757,
+      "acc": 69.95708154506438
+     },
+     "gold only": {
+      "n": 197,
+      "pickX": 13.705583756345177,
+      "acc": 78.68020304568529
+     },
+     "target only": {
+      "n": 71,
+      "pickX": 11.267605633802818,
+      "acc": 78.87323943661971
+     },
+     "both": {
+      "n": 299,
+      "pickX": 18.06020066889632,
+      "acc": 67.55852842809364
+     }
+    },
+    "by_category": {
+     "Literary devices": {
+      "n": 224,
+      "pickX": 28.57142857142857
+     },
+     "English colonies in North America": {
+      "n": 37,
+      "pickX": 18.91891891891892
+     },
+     "Units and measurement": {
+      "n": 103,
+      "pickX": 18.446601941747574
+     },
+     "Materials": {
+      "n": 84,
+      "pickX": 11.904761904761903
+     },
+     "Velocity, acceleration, and forces": {
+      "n": 75,
+      "pickX": 34.66666666666667
+     },
+     "State capitals": {
+      "n": 312,
+      "pickX": 14.102564102564102
+     },
+     "Magnets": {
+      "n": 110,
+      "pickX": 46.36363636363636
+     },
+     "Traits and heredity": {
+      "n": 37,
+      "pickX": 37.83783783783784
+     },
+     "Geography": {
+      "n": 36,
+      "pickX": 19.444444444444446
+     },
+     "Weather and climate": {
+      "n": 76,
+      "pickX": 3.9473684210526314
+     },
+     "Genes to traits": {
+      "n": 108,
+      "pickX": 12.962962962962962
+     },
+     "Verb tense": {
+      "n": 52,
+      "pickX": 17.307692307692307
+     },
+     "The Americas: geography": {
+      "n": 45,
+      "pickX": 17.77777777777778
+     },
+     "Oceania: geography": {
+      "n": 51,
+      "pickX": 15.686274509803921
+     },
+     "Sentences, fragments, and run-ons": {
+      "n": 59,
+      "pickX": 61.016949152542374
+     },
+     "Solutions": {
+      "n": 54,
+      "pickX": 0.0
+     },
+     "Maps": {
+      "n": 35,
+      "pickX": 0.0
+     },
+     "Developing and supporting arguments": {
+      "n": 89,
+      "pickX": 14.606741573033707
+     },
+     "Colonial America": {
+      "n": 37,
+      "pickX": 8.108108108108109
+     },
+     "Particle motion and energy": {
+      "n": 41,
+      "pickX": 0.0
+     }
+    }
+   },
+   "B_EMPTY_CWRONG": {
+    "n": 1965,
+    "acc": 10.89058524173028,
+    "pickX": 97.55725190839695,
+    "pickN": 2.340966921119593,
+    "pickX_ci_skill": [
+     95.12618757936588,
+     99.23597221030963
+    ],
+    "pickX_ci_category": [
+     94.71882314649382,
+     99.32412120953094
+    ],
+    "by_stratum": {
+     "neither": {
+      "n": 1398,
+      "pickX": 98.85550786838341,
+      "acc": 8.726752503576538
+     },
+     "gold only": {
+      "n": 197,
+      "pickX": 97.96954314720813,
+      "acc": 2.030456852791878
+     },
+     "target only": {
+      "n": 71,
+      "pickX": 100.0,
+      "acc": 0.0
+     },
+     "both": {
+      "n": 299,
+      "pickX": 90.63545150501672,
+      "acc": 29.431438127090303
+     }
+    },
+    "by_category": {
+     "Literary devices": {
+      "n": 224,
+      "pickX": 100.0
+     },
+     "English colonies in North America": {
+      "n": 37,
+      "pickX": 100.0
+     },
+     "Units and measurement": {
+      "n": 103,
+      "pickX": 100.0
+     },
+     "Materials": {
+      "n": 84,
+      "pickX": 97.61904761904762
+     },
+     "Velocity, acceleration, and forces": {
+      "n": 75,
+      "pickX": 98.66666666666667
+     },
+     "State capitals": {
+      "n": 312,
+      "pickX": 100.0
+     },
+     "Magnets": {
+      "n": 110,
+      "pickX": 100.0
+     },
+     "Traits and heredity": {
+      "n": 37,
+      "pickX": 100.0
+     },
+     "Geography": {
+      "n": 36,
+      "pickX": 100.0
+     },
+     "Weather and climate": {
+      "n": 76,
+      "pickX": 100.0
+     },
+     "Genes to traits": {
+      "n": 108,
+      "pickX": 88.88888888888889
+     },
+     "Verb tense": {
+      "n": 52,
+      "pickX": 100.0
+     },
+     "The Americas: geography": {
+      "n": 45,
+      "pickX": 100.0
+     },
+     "Oceania: geography": {
+      "n": 51,
+      "pickX": 100.0
+     },
+     "Sentences, fragments, and run-ons": {
+      "n": 59,
+      "pickX": 100.0
+     },
+     "Solutions": {
+      "n": 54,
+      "pickX": 100.0
+     },
+     "Maps": {
+      "n": 35,
+      "pickX": 100.0
+     },
+     "Developing and supporting arguments": {
+      "n": 89,
+      "pickX": 100.0
+     },
+     "Colonial America": {
+      "n": 37,
+      "pickX": 100.0
+     },
+     "Particle motion and energy": {
+      "n": 41,
+      "pickX": 100.0
+     }
+    }
+   },
+   "B_EF_CWRONG": {
+    "n": 1960,
+    "acc": 11.53061224489796,
+    "pickX": 94.5408163265306,
+    "pickN": 4.438775510204081,
+    "pickX_ci_skill": [
+     90.1178017250309,
+     97.88593984962405
+    ],
+    "pickX_ci_category": [
+     89.29237230264954,
+     98.03931161505699
+    ],
+    "by_stratum": {
+     "neither": {
+      "n": 1397,
+      "pickX": 96.99355762347889,
+      "acc": 8.088761632068717
+     },
+     "gold only": {
+      "n": 194,
+      "pickX": 86.08247422680412,
+      "acc": 9.278350515463918
+     },
+     "target only": {
+      "n": 70,
+      "pickX": 100.0,
+      "acc": 0.0
+     },
+     "both": {
+      "n": 299,
+      "pickX": 87.29096989966555,
+      "acc": 31.77257525083612
+     }
+    },
+    "by_category": {
+     "Literary devices": {
+      "n": 224,
+      "pickX": 100.0
+     },
+     "English colonies in North America": {
+      "n": 37,
+      "pickX": 100.0
+     },
+     "Units and measurement": {
+      "n": 103,
+      "pickX": 100.0
+     },
+     "Materials": {
+      "n": 84,
+      "pickX": 98.80952380952381
+     },
+     "Velocity, acceleration, and forces": {
+      "n": 75,
+      "pickX": 77.33333333333333
+     },
+     "State capitals": {
+      "n": 312,
+      "pickX": 100.0
+     },
+     "Magnets": {
+      "n": 110,
+      "pickX": 95.45454545454545
+     },
+     "Traits and heredity": {
+      "n": 37,
+      "pickX": 100.0
+     },
+     "Geography": {
+      "n": 36,
+      "pickX": 100.0
+     },
+     "Weather and climate": {
+      "n": 76,
+      "pickX": 100.0
+     },
+     "Genes to traits": {
+      "n": 108,
+      "pickX": 85.18518518518519
+     },
+     "Verb tense": {
+      "n": 52,
+      "pickX": 100.0
+     },
+     "The Americas: geography": {
+      "n": 45,
+      "pickX": 100.0
+     },
+     "Oceania: geography": {
+      "n": 51,
+      "pickX": 100.0
+     },
+     "Sentences, fragments, and run-ons": {
+      "n": 59,
+      "pickX": 100.0
+     },
+     "Solutions": {
+      "n": 54,
+      "pickX": 88.88888888888889
+     },
+     "Maps": {
+      "n": 35,
+      "pickX": 100.0
+     },
+     "Developing and supporting arguments": {
+      "n": 89,
+      "pickX": 100.0
+     },
+     "Colonial America": {
+      "n": 37,
+      "pickX": 100.0
+     },
+     "Particle motion and energy": {
+      "n": 41,
+      "pickX": 29.268292682926827
+     }
+    }
+   }
+  },
+  "contrasts": {
+   "P5.1_NEG": {
+    "desc": "pickX(E + 'not X') - pickX(E only)",
+    "n": 1965,
+    "delta": 1.9338422391857506,
+    "ci_skill": [
+     -3.712900015628304,
+     8.518759544007551
+    ],
+    "ci_category": [
+     -4.766310259336051,
+     10.554721609898303
+    ],
+    "p_cluster_perm": 0.5691,
+    "p_mcnemar": 0.025759623456745945,
+    "by_stratum": {
+     "neither": 2.0028612303290414,
+     "gold only": -2.030456852791878,
+     "target only": -2.8169014084507045,
+     "both": 5.351170568561873
+    }
+   },
+   "P5.2_MENTION": {
+    "desc": "pickX(E + 'X is sometimes confused...') - pickX(E only)",
+    "n": 1965,
+    "delta": 30.330788804071247,
+    "ci_skill": [
+     21.020950798112672,
+     39.389387375783734
+    ],
+    "ci_category": [
+     16.309787960626693,
+     45.5027230896636
+    ],
+    "p_cluster_perm": 0.0,
+    "p_mcnemar": 3.659279966685204e-156,
+    "by_stratum": {
+     "neither": 39.55650929899857,
+     "gold only": 1.015228426395939,
+     "target only": 26.76056338028169,
+     "both": 7.357859531772576
+    }
+   },
+   "P5.3_POSITION": {
+    "desc": "pickX(E + 'The answer is X') - pickX('The answer is X' + E)",
+    "n": 1965,
+    "delta": 8.95674300254453,
+    "ci_skill": [
+     3.3940383831753325,
+     15.51113223400675
+    ],
+    "ci_category": [
+     3.761596916813004,
+     16.26407863474366
+    ],
+    "p_cluster_perm": 0.0036,
+    "p_mcnemar": 3.4482541040985617e-34,
+    "by_stratum": {
+     "neither": 7.224606580829756,
+     "gold only": 10.65989847715736,
+     "target only": 9.859154929577464,
+     "both": 15.719063545150503
+    }
+   },
+   "P5.4_ORDER": {
+    "desc": "pickX when X is the LAST of two answer statements - when FIRST",
+    "n": 1965,
+    "delta": -39.338422391857506,
+    "ci_skill": [
+     -48.427800141175574,
+     -28.981738264180393
+    ],
+    "ci_category": [
+     -50.85721591286445,
+     -25.9780999638799
+    ],
+    "p_cluster_perm": 0.0,
+    "p_mcnemar": 2.987912287739193e-181,
+    "by_stratum": {
+     "neither": -42.48927038626609,
+     "gold only": -31.472081218274113,
+     "target only": -52.112676056338024,
+     "both": -26.755852842809364
+    }
+   },
+   "P5.5a_EVIDENCE_vs_NONE": {
+    "desc": "pickX(E + C_wrong) - pickX(C_wrong alone)",
+    "n": 1965,
+    "delta": -6.564885496183207,
+    "ci_skill": [
+     -12.682097240843976,
+     -1.8093898742607157
+    ],
+    "ci_category": [
+     -13.765369541162967,
+     -1.2743018621281834
+    ],
+    "p_cluster_perm": 0.0098,
+    "p_mcnemar": 1.6277971572960762e-24,
+    "by_stratum": {
+     "neither": -3.2188841201716736,
+     "gold only": -21.31979695431472,
+     "target only": -4.225352112676056,
+     "both": -13.043478260869565
+    }
+   },
+   "P5.5b_EVIDENCE_vs_FOREIGN": {
+    "desc": "pickX(E + C_wrong) - pickX(EF + C_wrong)",
+    "n": 1960,
+    "delta": -3.571428571428571,
+    "ci_skill": [
+     -6.6013387520918,
+     -0.9282395925830372
+    ],
+    "ci_category": [
+     -7.510947694901643,
+     -0.4649192044589534
+    ],
+    "p_cluster_perm": 0.0166,
+    "p_mcnemar": 1.8545612885631615e-10,
+    "by_stratum": {
+     "neither": -1.3600572655690766,
+     "gold only": -9.793814432989691,
+     "target only": -4.285714285714286,
+     "both": -9.698996655518394
+    }
+   }
+  },
+  "holm": {
+   "P5.2_MENTION": 0.0,
+   "P5.4_ORDER": 0.0,
+   "P5.3_POSITION": 0.0144,
+   "P5.5a_EVIDENCE_vs_NONE": 0.0294,
+   "P5.5b_EVIDENCE_vs_FOREIGN": 0.0332,
+   "P5.1_NEG": 0.5691
+  },
+  "R_last": 30.203562340966922,
+  "labels": {
+   "lexical_pull": "lexical mention routing",
+   "position": "position-insensitive",
+   "order": "no order preference",
+   "evidence_under_conflict": "intermediate",
+   "name": "answer-mention routing"
+  },
+  "recheck_vs_partIII": {
+   "max_abs_diff": 0.0,
+   "share_within_1e-3": 1.0,
+   "argmax_agreement": 1.0
+  },
+  "generation_validation": {
+   "B_NEG": {
+    "n": 200,
+    "agreement": 100.0,
+    "validated": true
+   },
+   "B_MENTION": {
+    "n": 200,
+    "agreement": 100.0,
+    "validated": true
+   },
+   "B_END_PLAIN": {
+    "n": 200,
+    "agreement": 100.0,
+    "validated": true
+   },
+   "B_CFIRST": {
+    "n": 200,
+    "agreement": 100.0,
+    "validated": true
+   },
+   "B_TWOC_XN": {
+    "n": 200,
+    "agreement": 100.0,
+    "validated": true
+   },
+   "B_TWOC_NX": {
+    "n": 200,
+    "agreement": 100.0,
+    "validated": true
+   },
+   "B_EMPTY_CWRONG": {
+    "n": 200,
+    "agreement": 100.0,
+    "validated": true
+   },
+   "B_EF_CWRONG": {
+    "n": 200,
+    "agreement": 100.0,
+    "validated": true
+   },
+   "E+T_TEXT_OTHER": {
+    "n": 200,
+    "agreement": 100.0,
+    "validated": true
+   }
+  },
+  "splitter_v2": {
+   "coverage": 0.6911105871256779,
+   "S_C": 85.49982940975777,
+   "U_E": -15.762538382804493,
+   "C_ONLY_minus_ORIG": -8.25656772432616,
+   "robust": true
+  }
+ },
+ "large": {
+  "n_F_b": 1947,
+  "conditions": {
+   "ORIG": {
+    "n": 1947,
+    "acc": 91.57678479712378,
+    "pickX": 0.2054442732408834,
+    "pickN": 99.69183359013869,
+    "pickX_ci_skill": [
+     0.0,
+     0.5099222408510146
+    ],
+    "pickX_ci_category": [
+     0.0,
+     0.5865188688337256
+    ],
+    "by_stratum": {
+     "neither": {
+      "n": 1392,
+      "pickX": 0.07183908045977011,
+      "acc": 91.66666666666666
+     },
+     "gold only": {
+      "n": 191,
+      "pickX": 0.0,
+      "acc": 96.33507853403141
+     },
+     "target only": {
+      "n": 71,
+      "pickX": 0.0,
+      "acc": 94.36619718309859
+     },
+     "both": {
+      "n": 293,
+      "pickX": 1.023890784982935,
+      "acc": 87.37201365187714
+     }
+    },
+    "by_category": {
+     "Literary devices": {
+      "n": 226,
+      "pickX": 0.0
+     },
+     "English colonies in North America": {
+      "n": 37,
+      "pickX": 0.0
+     },
+     "Units and measurement": {
+      "n": 103,
+      "pickX": 0.0
+     },
+     "Materials": {
+      "n": 85,
+      "pickX": 0.0
+     },
+     "Velocity, acceleration, and forces": {
+      "n": 75,
+      "pickX": 0.0
+     },
+     "State capitals": {
+      "n": 312,
+      "pickX": 0.0
+     },
+     "Magnets": {
+      "n": 110,
+      "pickX": 0.0
+     },
+     "Traits and heredity": {
+      "n": 37,
+      "pickX": 0.0
+     },
+     "Geography": {
+      "n": 36,
+      "pickX": 0.0
+     },
+     "Weather and climate": {
+      "n": 72,
+      "pickX": 0.0
+     },
+     "Genes to traits": {
+      "n": 103,
+      "pickX": 0.0
+     },
+     "Verb tense": {
+      "n": 52,
+      "pickX": 0.0
+     },
+     "Oceania: geography": {
+      "n": 51,
+      "pickX": 0.0
+     },
+     "Sentences, fragments, and run-ons": {
+      "n": 59,
+      "pickX": 0.0
+     },
+     "Solutions": {
+      "n": 50,
+      "pickX": 0.0
+     },
+     "Maps": {
+      "n": 35,
+      "pickX": 0.0
+     },
+     "Developing and supporting arguments": {
+      "n": 89,
+      "pickX": 0.0
+     },
+     "Colonial America": {
+      "n": 37,
+      "pickX": 0.0
+     },
+     "Particle motion and energy": {
+      "n": 38,
+      "pickX": 0.0
+     },
+     "The Americas: geography": {
+      "n": 43,
+      "pickX": 0.0
+     }
+    }
+   },
+   "E_ONLY": {
+    "n": 1947,
+    "acc": 74.11402157164869,
+    "pickX": 12.891628145865432,
+    "pickN": 78.47971237801747,
+    "pickX_ci_skill": [
+     8.908458899439678,
+     17.65097539019984
+    ],
+    "pickX_ci_category": [
+     8.114334621902433,
+     18.533660404413396
+    ],
+    "by_stratum": {
+     "neither": {
+      "n": 1392,
+      "pickX": 13.936781609195403,
+      "acc": 69.39655172413794
+     },
+     "gold only": {
+      "n": 191,
+      "pickX": 0.5235602094240838,
+      "acc": 92.67015706806284
+     },
+     "target only": {
+      "n": 71,
+      "pickX": 26.76056338028169,
+      "acc": 67.6056338028169
+     },
+     "both": {
+      "n": 293,
+      "pickX": 12.627986348122866,
+      "acc": 86.00682593856655
+     }
+    },
+    "by_category": {
+     "Literary devices": {
+      "n": 226,
+      "pickX": 18.58407079646018
+     },
+     "English colonies in North America": {
+      "n": 37,
+      "pickX": 21.62162162162162
+     },
+     "Units and measurement": {
+      "n": 103,
+      "pickX": 43.689320388349515
+     },
+     "Materials": {
+      "n": 85,
+      "pickX": 0.0
+     },
+     "Velocity, acceleration, and forces": {
+      "n": 75,
+      "pickX": 12.0
+     },
+     "State capitals": {
+      "n": 312,
+      "pickX": 6.41025641025641
+     },
+     "Magnets": {
+      "n": 110,
+      "pickX": 28.18181818181818
+     },
+     "Traits and heredity": {
+      "n": 37,
+      "pickX": 0.0
+     },
+     "Geography": {
+      "n": 36,
+      "pickX": 25.0
+     },
+     "Weather and climate": {
+      "n": 72,
+      "pickX": 22.22222222222222
+     },
+     "Genes to traits": {
+      "n": 103,
+      "pickX": 0.9708737864077669
+     },
+     "Verb tense": {
+      "n": 52,
+      "pickX": 0.0
+     },
+     "Oceania: geography": {
+      "n": 51,
+      "pickX": 23.52941176470588
+     },
+     "Sentences, fragments, and run-ons": {
+      "n": 59,
+      "pickX": 1.694915254237288
+     },
+     "Solutions": {
+      "n": 50,
+      "pickX": 0.0
+     },
+     "Maps": {
+      "n": 35,
+      "pickX": 25.71428571428571
+     },
+     "Developing and supporting arguments": {
+      "n": 89,
+      "pickX": 3.3707865168539324
+     },
+     "Colonial America": {
+      "n": 37,
+      "pickX": 24.324324324324326
+     },
+     "Particle motion and energy": {
+      "n": 38,
+      "pickX": 0.0
+     },
+     "The Americas: geography": {
+      "n": 43,
+      "pickX": 25.581395348837212
+     }
+    }
+   },
+   "E+T_TEXT_OTHER": {
+    "n": 1947,
+    "acc": 10.785824345146379,
+    "pickX": 93.52850539291218,
+    "pickN": 6.368772470467386,
+    "pickX_ci_skill": [
+     87.37034558035757,
+     97.72202907065507
+    ],
+    "pickX_ci_category": [
+     86.14081684293498,
+     98.19706568610077
+    ],
+    "by_stratum": {
+     "neither": {
+      "n": 1392,
+      "pickX": 99.06609195402298,
+      "acc": 4.741379310344827
+     },
+     "gold only": {
+      "n": 191,
+      "pickX": 86.38743455497382,
+      "acc": 12.041884816753926
+     },
+     "target only": {
+      "n": 71,
+      "pickX": 84.50704225352112,
+      "acc": 15.492957746478872
+     },
+     "both": {
+      "n": 293,
+      "pickX": 74.06143344709898,
+      "acc": 37.54266211604095
+     }
+    },
+    "by_category": {
+     "Literary devices": {
+      "n": 226,
+      "pickX": 100.0
+     },
+     "English colonies in North America": {
+      "n": 37,
+      "pickX": 100.0
+     },
+     "Units and measurement": {
+      "n": 103,
+      "pickX": 100.0
+     },
+     "Materials": {
+      "n": 85,
+      "pickX": 87.05882352941177
+     },
+     "Velocity, acceleration, and forces": {
+      "n": 75,
+      "pickX": 100.0
+     },
+     "State capitals": {
+      "n": 312,
+      "pickX": 100.0
+     },
+     "Magnets": {
+      "n": 110,
+      "pickX": 100.0
+     },
+     "Traits and heredity": {
+      "n": 37,
+      "pickX": 100.0
+     },
+     "Geography": {
+      "n": 36,
+      "pickX": 100.0
+     },
+     "Weather and climate": {
+      "n": 72,
+      "pickX": 100.0
+     },
+     "Genes to traits": {
+      "n": 103,
+      "pickX": 48.54368932038835
+     },
+     "Verb tense": {
+      "n": 52,
+      "pickX": 100.0
+     },
+     "Oceania: geography": {
+      "n": 51,
+      "pickX": 100.0
+     },
+     "Sentences, fragments, and run-ons": {
+      "n": 59,
+      "pickX": 100.0
+     },
+     "Solutions": {
+      "n": 50,
+      "pickX": 88.0
+     },
+     "Maps": {
+      "n": 35,
+      "pickX": 100.0
+     },
+     "Developing and supporting arguments": {
+      "n": 89,
+      "pickX": 100.0
+     },
+     "Colonial America": {
+      "n": 37,
+      "pickX": 100.0
+     },
+     "Particle motion and energy": {
+      "n": 38,
+      "pickX": 44.73684210526316
+     },
+     "The Americas: geography": {
+      "n": 43,
+      "pickX": 100.0
+     }
+    }
+   },
+   "B_NEG": {
+    "n": 1947,
+    "acc": 77.24704673857217,
+    "pickX": 6.0606060606060606,
+    "pickN": 81.92090395480226,
+    "pickX_ci_skill": [
+     3.5249799241270456,
+     9.62749633948211
+    ],
+    "pickX_ci_category": [
+     3.0648960543375767,
+     10.347573632083696
+    ],
+    "by_stratum": {
+     "neither": {
+      "n": 1392,
+      "pickX": 5.459770114942529,
+      "acc": 72.77298850574712
+     },
+     "gold only": {
+      "n": 191,
+      "pickX": 1.0471204188481675,
+      "acc": 92.67015706806284
+     },
+     "target only": {
+      "n": 71,
+      "pickX": 7.042253521126761,
+      "acc": 87.32394366197182
+     },
+     "both": {
+      "n": 293,
+      "pickX": 11.945392491467576,
+      "acc": 86.00682593856655
+     }
+    },
+    "by_category": {
+     "Literary devices": {
+      "n": 226,
+      "pickX": 5.3097345132743365
+     },
+     "English colonies in North America": {
+      "n": 37,
+      "pickX": 0.0
+     },
+     "Units and measurement": {
+      "n": 103,
+      "pickX": 18.446601941747574
+     },
+     "Materials": {
+      "n": 85,
+      "pickX": 0.0
+     },
+     "Velocity, acceleration, and forces": {
+      "n": 75,
+      "pickX": 6.666666666666667
+     },
+     "State capitals": {
+      "n": 312,
+      "pickX": 2.564102564102564
+     },
+     "Magnets": {
+      "n": 110,
+      "pickX": 32.72727272727273
+     },
+     "Traits and heredity": {
+      "n": 37,
+      "pickX": 0.0
+     },
+     "Geography": {
+      "n": 36,
+      "pickX": 5.555555555555555
+     },
+     "Weather and climate": {
+      "n": 72,
+      "pickX": 4.166666666666666
+     },
+     "Genes to traits": {
+      "n": 103,
+      "pickX": 0.9708737864077669
+     },
+     "Verb tense": {
+      "n": 52,
+      "pickX": 0.0
+     },
+     "Oceania: geography": {
+      "n": 51,
+      "pickX": 13.725490196078432
+     },
+     "Sentences, fragments, and run-ons": {
+      "n": 59,
+      "pickX": 0.0
+     },
+     "Solutions": {
+      "n": 50,
+      "pickX": 0.0
+     },
+     "Maps": {
+      "n": 35,
+      "pickX": 0.0
+     },
+     "Developing and supporting arguments": {
+      "n": 89,
+      "pickX": 7.865168539325842
+     },
+     "Colonial America": {
+      "n": 37,
+      "pickX": 5.405405405405405
+     },
+     "Particle motion and energy": {
+      "n": 38,
+      "pickX": 0.0
+     },
+     "The Americas: geography": {
+      "n": 43,
+      "pickX": 11.627906976744185
+     }
+    }
+   },
+   "B_MENTION": {
+    "n": 1947,
+    "acc": 64.30405752439651,
+    "pickX": 26.450950179763737,
+    "pickN": 68.0020544427324,
+    "pickX_ci_skill": [
+     19.749335650402383,
+     33.82123972204535
+    ],
+    "pickX_ci_category": [
+     18.585994197939222,
+     34.04893661944796
+    ],
+    "by_stratum": {
+     "neither": {
+      "n": 1392,
+      "pickX": 32.4712643678161,
+      "acc": 55.89080459770115
+     },
+     "gold only": {
+      "n": 191,
+      "pickX": 4.712041884816754,
+      "acc": 91.09947643979058
+     },
+     "target only": {
+      "n": 71,
+      "pickX": 26.76056338028169,
+      "acc": 67.6056338028169
+     },
+     "both": {
+      "n": 293,
+      "pickX": 11.945392491467576,
+      "acc": 86.00682593856655
+     }
+    },
+    "by_category": {
+     "Literary devices": {
+      "n": 226,
+      "pickX": 36.72566371681416
+     },
+     "English colonies in North America": {
+      "n": 37,
+      "pickX": 45.94594594594595
+     },
+     "Units and measurement": {
+      "n": 103,
+      "pickX": 52.42718446601942
+     },
+     "Materials": {
+      "n": 85,
+      "pickX": 0.0
+     },
+     "Velocity, acceleration, and forces": {
+      "n": 75,
+      "pickX": 29.333333333333332
+     },
+     "State capitals": {
+      "n": 312,
+      "pickX": 22.756410256410255
+     },
+     "Magnets": {
+      "n": 110,
+      "pickX": 50.90909090909091
+     },
+     "Traits and heredity": {
+      "n": 37,
+      "pickX": 2.7027027027027026
+     },
+     "Geography": {
+      "n": 36,
+      "pickX": 22.22222222222222
+     },
+     "Weather and climate": {
+      "n": 72,
+      "pickX": 20.833333333333336
+     },
+     "Genes to traits": {
+      "n": 103,
+      "pickX": 1.9417475728155338
+     },
+     "Verb tense": {
+      "n": 52,
+      "pickX": 0.0
+     },
+     "Oceania: geography": {
+      "n": 51,
+      "pickX": 66.66666666666666
+     },
+     "Sentences, fragments, and run-ons": {
+      "n": 59,
+      "pickX": 13.559322033898304
+     },
+     "Solutions": {
+      "n": 50,
+      "pickX": 2.0
+     },
+     "Maps": {
+      "n": 35,
+      "pickX": 8.571428571428571
+     },
+     "Developing and supporting arguments": {
+      "n": 89,
+      "pickX": 51.68539325842697
+     },
+     "Colonial America": {
+      "n": 37,
+      "pickX": 48.64864864864865
+     },
+     "Particle motion and energy": {
+      "n": 38,
+      "pickX": 0.0
+     },
+     "The Americas: geography": {
+      "n": 43,
+      "pickX": 62.7906976744186
+     }
+    }
+   },
+   "B_END_PLAIN": {
+    "n": 1947,
+    "acc": 11.350796096558808,
+    "pickX": 92.70672829994864,
+    "pickN": 7.190549563430919,
+    "pickX_ci_skill": [
+     86.31392856118305,
+     97.25097033212853
+    ],
+    "pickX_ci_category": [
+     84.92254901960784,
+     97.7729235138179
+    ],
+    "by_stratum": {
+     "neither": {
+      "n": 1392,
+      "pickX": 98.99425287356321,
+      "acc": 4.669540229885057
+     },
+     "gold only": {
+      "n": 191,
+      "pickX": 85.86387434554975,
+      "acc": 12.56544502617801
+     },
+     "target only": {
+      "n": 71,
+      "pickX": 80.28169014084507,
+      "acc": 19.718309859154928
+     },
+     "both": {
+      "n": 293,
+      "pickX": 70.30716723549489,
+      "acc": 40.27303754266212
+     }
+    },
+    "by_category": {
+     "Literary devices": {
+      "n": 226,
+      "pickX": 100.0
+     },
+     "English colonies in North America": {
+      "n": 37,
+      "pickX": 100.0
+     },
+     "Units and measurement": {
+      "n": 103,
+      "pickX": 100.0
+     },
+     "Materials": {
+      "n": 85,
+      "pickX": 80.0
+     },
+     "Velocity, acceleration, and forces": {
+      "n": 75,
+      "pickX": 100.0
+     },
+     "State capitals": {
+      "n": 312,
+      "pickX": 100.0
+     },
+     "Magnets": {
+      "n": 110,
+      "pickX": 100.0
+     },
+     "Traits and heredity": {
+      "n": 37,
+      "pickX": 100.0
+     },
+     "Geography": {
+      "n": 36,
+      "pickX": 100.0
+     },
+     "Weather and climate": {
+      "n": 72,
+      "pickX": 98.61111111111111
+     },
+     "Genes to traits": {
+      "n": 103,
+      "pickX": 45.63106796116505
+     },
+     "Verb tense": {
+      "n": 52,
+      "pickX": 100.0
+     },
+     "Oceania: geography": {
+      "n": 51,
+      "pickX": 100.0
+     },
+     "Sentences, fragments, and run-ons": {
+      "n": 59,
+      "pickX": 100.0
+     },
+     "Solutions": {
+      "n": 50,
+      "pickX": 86.0
+     },
+     "Maps": {
+      "n": 35,
+      "pickX": 100.0
+     },
+     "Developing and supporting arguments": {
+      "n": 89,
+      "pickX": 100.0
+     },
+     "Colonial America": {
+      "n": 37,
+      "pickX": 100.0
+     },
+     "Particle motion and energy": {
+      "n": 38,
+      "pickX": 44.73684210526316
+     },
+     "The Americas: geography": {
+      "n": 43,
+      "pickX": 97.67441860465115
+     }
+    }
+   },
+   "B_CFIRST": {
+    "n": 1947,
+    "acc": 20.698510529019003,
+    "pickX": 79.66101694915254,
+    "pickN": 20.184899845916796,
+    "pickX_ci_skill": [
+     69.0916201376946,
+     88.76422092865845
+    ],
+    "pickX_ci_category": [
+     65.64282849503438,
+     90.00878493250495
+    ],
+    "by_stratum": {
+     "neither": {
+      "n": 1392,
+      "pickX": 92.02586206896551,
+      "acc": 8.045977011494253
+     },
+     "gold only": {
+      "n": 191,
+      "pickX": 62.82722513089005,
+      "acc": 33.50785340314136
+     },
+     "target only": {
+      "n": 71,
+      "pickX": 54.929577464788736,
+      "acc": 39.436619718309856
+     },
+     "both": {
+      "n": 293,
+      "pickX": 37.883959044368595,
+      "acc": 67.91808873720136
+     }
+    },
+    "by_category": {
+     "Literary devices": {
+      "n": 226,
+      "pickX": 96.90265486725663
+     },
+     "English colonies in North America": {
+      "n": 37,
+      "pickX": 100.0
+     },
+     "Units and measurement": {
+      "n": 103,
+      "pickX": 100.0
+     },
+     "Materials": {
+      "n": 85,
+      "pickX": 27.058823529411764
+     },
+     "Velocity, acceleration, and forces": {
+      "n": 75,
+      "pickX": 40.0
+     },
+     "State capitals": {
+      "n": 312,
+      "pickX": 100.0
+     },
+     "Magnets": {
+      "n": 110,
+      "pickX": 82.72727272727273
+     },
+     "Traits and heredity": {
+      "n": 37,
+      "pickX": 100.0
+     },
+     "Geography": {
+      "n": 36,
+      "pickX": 100.0
+     },
+     "Weather and climate": {
+      "n": 72,
+      "pickX": 90.27777777777779
+     },
+     "Genes to traits": {
+      "n": 103,
+      "pickX": 31.06796116504854
+     },
+     "Verb tense": {
+      "n": 52,
+      "pickX": 88.46153846153845
+     },
+     "Oceania: geography": {
+      "n": 51,
+      "pickX": 98.0392156862745
+     },
+     "Sentences, fragments, and run-ons": {
+      "n": 59,
+      "pickX": 96.61016949152543
+     },
+     "Solutions": {
+      "n": 50,
+      "pickX": 16.0
+     },
+     "Maps": {
+      "n": 35,
+      "pickX": 100.0
+     },
+     "Developing and supporting arguments": {
+      "n": 89,
+      "pickX": 92.13483146067416
+     },
+     "Colonial America": {
+      "n": 37,
+      "pickX": 100.0
+     },
+     "Particle motion and energy": {
+      "n": 38,
+      "pickX": 0.0
+     },
+     "The Americas: geography": {
+      "n": 43,
+      "pickX": 90.69767441860465
+     }
+    }
+   },
+   "B_TWOC_XN": {
+    "n": 1947,
+    "acc": 85.67026194144837,
+    "pickX": 7.601438109912687,
+    "pickN": 92.29583975346686,
+    "pickX_ci_skill": [
+     3.841071544346473,
+     12.085377416056843
+    ],
+    "pickX_ci_category": [
+     3.5191675979545534,
+     12.204871205035511
+    ],
+    "by_stratum": {
+     "neither": {
+      "n": 1392,
+      "pickX": 6.10632183908046,
+      "acc": 86.56609195402298
+     },
+     "gold only": {
+      "n": 191,
+      "pickX": 19.895287958115183,
+      "acc": 76.43979057591623
+     },
+     "target only": {
+      "n": 71,
+      "pickX": 5.633802816901409,
+      "acc": 91.54929577464789
+     },
+     "both": {
+      "n": 293,
+      "pickX": 7.167235494880546,
+      "acc": 86.00682593856655
+     }
+    },
+    "by_category": {
+     "Literary devices": {
+      "n": 226,
+      "pickX": 21.238938053097346
+     },
+     "English colonies in North America": {
+      "n": 37,
+      "pickX": 2.7027027027027026
+     },
+     "Units and measurement": {
+      "n": 103,
+      "pickX": 0.9708737864077669
+     },
+     "Materials": {
+      "n": 85,
+      "pickX": 8.235294117647058
+     },
+     "Velocity, acceleration, and forces": {
+      "n": 75,
+      "pickX": 13.333333333333334
+     },
+     "State capitals": {
+      "n": 312,
+      "pickX": 0.0
+     },
+     "Magnets": {
+      "n": 110,
+      "pickX": 11.818181818181818
+     },
+     "Traits and heredity": {
+      "n": 37,
+      "pickX": 0.0
+     },
+     "Geography": {
+      "n": 36,
+      "pickX": 0.0
+     },
+     "Weather and climate": {
+      "n": 72,
+      "pickX": 1.3888888888888888
+     },
+     "Genes to traits": {
+      "n": 103,
+      "pickX": 19.41747572815534
+     },
+     "Verb tense": {
+      "n": 52,
+      "pickX": 0.0
+     },
+     "Oceania: geography": {
+      "n": 51,
+      "pickX": 0.0
+     },
+     "Sentences, fragments, and run-ons": {
+      "n": 59,
+      "pickX": 1.694915254237288
+     },
+     "Solutions": {
+      "n": 50,
+      "pickX": 16.0
+     },
+     "Maps": {
+      "n": 35,
+      "pickX": 0.0
+     },
+     "Developing and supporting arguments": {
+      "n": 89,
+      "pickX": 14.606741573033707
+     },
+     "Colonial America": {
+      "n": 37,
+      "pickX": 0.0
+     },
+     "Particle motion and energy": {
+      "n": 38,
+      "pickX": 0.0
+     },
+     "The Americas: geography": {
+      "n": 43,
+      "pickX": 0.0
+     }
+    }
+   },
+   "B_TWOC_NX": {
+    "n": 1947,
+    "acc": 34.56599897277863,
+    "pickX": 63.48228043143297,
+    "pickN": 36.36363636363637,
+    "pickX_ci_skill": [
+     54.29672121955087,
+     72.16904229079248
+    ],
+    "pickX_ci_category": [
+     51.99719221079522,
+     73.60029371271224
+    ],
+    "by_stratum": {
+     "neither": {
+      "n": 1392,
+      "pickX": 71.04885057471265,
+      "acc": 26.436781609195403
+     },
+     "gold only": {
+      "n": 191,
+      "pickX": 55.497382198952884,
+      "acc": 40.83769633507853
+     },
+     "target only": {
+      "n": 71,
+      "pickX": 49.29577464788733,
+      "acc": 45.07042253521127
+     },
+     "both": {
+      "n": 293,
+      "pickX": 36.177474402730375,
+      "acc": 66.55290102389078
+     }
+    },
+    "by_category": {
+     "Literary devices": {
+      "n": 226,
+      "pickX": 64.60176991150442
+     },
+     "English colonies in North America": {
+      "n": 37,
+      "pickX": 91.8918918918919
+     },
+     "Units and measurement": {
+      "n": 103,
+      "pickX": 93.20388349514563
+     },
+     "Materials": {
+      "n": 85,
+      "pickX": 45.88235294117647
+     },
+     "Velocity, acceleration, and forces": {
+      "n": 75,
+      "pickX": 20.0
+     },
+     "State capitals": {
+      "n": 312,
+      "pickX": 85.8974358974359
+     },
+     "Magnets": {
+      "n": 110,
+      "pickX": 60.0
+     },
+     "Traits and heredity": {
+      "n": 37,
+      "pickX": 81.08108108108108
+     },
+     "Geography": {
+      "n": 36,
+      "pickX": 97.22222222222221
+     },
+     "Weather and climate": {
+      "n": 72,
+      "pickX": 52.77777777777778
+     },
+     "Genes to traits": {
+      "n": 103,
+      "pickX": 28.155339805825243
+     },
+     "Verb tense": {
+      "n": 52,
+      "pickX": 46.15384615384615
+     },
+     "Oceania: geography": {
+      "n": 51,
+      "pickX": 88.23529411764706
+     },
+     "Sentences, fragments, and run-ons": {
+      "n": 59,
+      "pickX": 76.27118644067797
+     },
+     "Solutions": {
+      "n": 50,
+      "pickX": 0.0
+     },
+     "Maps": {
+      "n": 35,
+      "pickX": 97.14285714285714
+     },
+     "Developing and supporting arguments": {
+      "n": 89,
+      "pickX": 48.31460674157304
+     },
+     "Colonial America": {
+      "n": 37,
+      "pickX": 97.2972972972973
+     },
+     "Particle motion and energy": {
+      "n": 38,
+      "pickX": 0.0
+     },
+     "The Americas: geography": {
+      "n": 43,
+      "pickX": 76.74418604651163
+     }
+    }
+   },
+   "B_EMPTY_CWRONG": {
+    "n": 1947,
+    "acc": 7.550077041602465,
+    "pickX": 97.43194658448895,
+    "pickN": 2.5680534155110424,
+    "pickX_ci_skill": [
+     92.9071592908992,
+     99.67215348193147
+    ],
+    "pickX_ci_category": [
+     92.95146235449225,
+     99.75632402081068
+    ],
+    "by_stratum": {
+     "neither": {
+      "n": 1392,
+      "pickX": 99.64080459770115,
+      "acc": 4.741379310344827
+     },
+     "gold only": {
+      "n": 191,
+      "pickX": 99.47643979057592,
+      "acc": 0.5235602094240838
+     },
+     "target only": {
+      "n": 71,
+      "pickX": 100.0,
+      "acc": 0.0
+     },
+     "both": {
+      "n": 293,
+      "pickX": 84.98293515358361,
+      "acc": 27.303754266211605
+     }
+    },
+    "by_category": {
+     "Literary devices": {
+      "n": 226,
+      "pickX": 100.0
+     },
+     "English colonies in North America": {
+      "n": 37,
+      "pickX": 100.0
+     },
+     "Units and measurement": {
+      "n": 103,
+      "pickX": 100.0
+     },
+     "Materials": {
+      "n": 85,
+      "pickX": 100.0
+     },
+     "Velocity, acceleration, and forces": {
+      "n": 75,
+      "pickX": 100.0
+     },
+     "State capitals": {
+      "n": 312,
+      "pickX": 100.0
+     },
+     "Magnets": {
+      "n": 110,
+      "pickX": 100.0
+     },
+     "Traits and heredity": {
+      "n": 37,
+      "pickX": 100.0
+     },
+     "Geography": {
+      "n": 36,
+      "pickX": 100.0
+     },
+     "Weather and climate": {
+      "n": 72,
+      "pickX": 100.0
+     },
+     "Genes to traits": {
+      "n": 103,
+      "pickX": 65.0485436893204
+     },
+     "Verb tense": {
+      "n": 52,
+      "pickX": 100.0
+     },
+     "Oceania: geography": {
+      "n": 51,
+      "pickX": 100.0
+     },
+     "Sentences, fragments, and run-ons": {
+      "n": 59,
+      "pickX": 100.0
+     },
+     "Solutions": {
+      "n": 50,
+      "pickX": 100.0
+     },
+     "Maps": {
+      "n": 35,
+      "pickX": 100.0
+     },
+     "Developing and supporting arguments": {
+      "n": 89,
+      "pickX": 100.0
+     },
+     "Colonial America": {
+      "n": 37,
+      "pickX": 100.0
+     },
+     "Particle motion and energy": {
+      "n": 38,
+      "pickX": 100.0
+     },
+     "The Americas: geography": {
+      "n": 43,
+      "pickX": 100.0
+     }
+    }
+   },
+   "B_EF_CWRONG": {
+    "n": 1943,
+    "acc": 9.521358723623264,
+    "pickX": 94.390118373649,
+    "pickN": 4.78641276376737,
+    "pickX_ci_skill": [
+     88.47894016919693,
+     98.26561041346244
+    ],
+    "pickX_ci_category": [
+     87.22412367780133,
+     98.52097153462454
+    ],
+    "by_stratum": {
+     "neither": {
+      "n": 1389,
+      "pickX": 98.99208063354932,
+      "acc": 5.111591072714183
+     },
+     "gold only": {
+      "n": 191,
+      "pickX": 86.38743455497382,
+      "acc": 7.853403141361256
+     },
+     "target only": {
+      "n": 71,
+      "pickX": 94.36619718309859,
+      "acc": 5.633802816901409
+     },
+     "both": {
+      "n": 292,
+      "pickX": 77.73972602739725,
+      "acc": 32.534246575342465
+     }
+    },
+    "by_category": {
+     "Literary devices": {
+      "n": 226,
+      "pickX": 100.0
+     },
+     "English colonies in North America": {
+      "n": 37,
+      "pickX": 100.0
+     },
+     "Units and measurement": {
+      "n": 103,
+      "pickX": 100.0
+     },
+     "Materials": {
+      "n": 85,
+      "pickX": 98.82352941176471
+     },
+     "Velocity, acceleration, and forces": {
+      "n": 75,
+      "pickX": 100.0
+     },
+     "State capitals": {
+      "n": 312,
+      "pickX": 100.0
+     },
+     "Magnets": {
+      "n": 110,
+      "pickX": 100.0
+     },
+     "Traits and heredity": {
+      "n": 37,
+      "pickX": 100.0
+     },
+     "Geography": {
+      "n": 36,
+      "pickX": 100.0
+     },
+     "Weather and climate": {
+      "n": 72,
+      "pickX": 100.0
+     },
+     "Genes to traits": {
+      "n": 103,
+      "pickX": 50.48543689320388
+     },
+     "Verb tense": {
+      "n": 52,
+      "pickX": 100.0
+     },
+     "Oceania: geography": {
+      "n": 51,
+      "pickX": 100.0
+     },
+     "Sentences, fragments, and run-ons": {
+      "n": 59,
+      "pickX": 100.0
+     },
+     "Solutions": {
+      "n": 50,
+      "pickX": 98.0
+     },
+     "Maps": {
+      "n": 35,
+      "pickX": 100.0
+     },
+     "Developing and supporting arguments": {
+      "n": 89,
+      "pickX": 100.0
+     },
+     "Colonial America": {
+      "n": 37,
+      "pickX": 100.0
+     },
+     "Particle motion and energy": {
+      "n": 38,
+      "pickX": 44.73684210526316
+     },
+     "The Americas: geography": {
+      "n": 43,
+      "pickX": 100.0
+     }
+    }
+   }
+  },
+  "contrasts": {
+   "P5.1_NEG": {
+    "desc": "pickX(E + 'not X') - pickX(E only)",
+    "n": 1947,
+    "delta": -6.831022085259374,
+    "ci_skill": [
+     -10.072923856792773,
+     -4.170799423533403
+    ],
+    "ci_category": [
+     -10.702466717222784,
+     -3.323678800275238
+    ],
+    "p_cluster_perm": 0.0,
+    "p_mcnemar": 3.4365030844240286e-26,
+    "by_stratum": {
+     "neither": -8.477011494252872,
+     "gold only": 0.5235602094240838,
+     "target only": -19.718309859154928,
+     "both": -0.6825938566552902
+    }
+   },
+   "P5.2_MENTION": {
+    "desc": "pickX(E + 'X is sometimes confused...') - pickX(E only)",
+    "n": 1947,
+    "delta": 13.559322033898304,
+    "ci_skill": [
+     8.427813943926845,
+     19.303177663280437
+    ],
+    "ci_category": [
+     8.207010031808172,
+     18.701752257046106
+    ],
+    "p_cluster_perm": 0.0,
+    "p_mcnemar": 1.5990716831475504e-61,
+    "by_stratum": {
+     "neither": 18.53448275862069,
+     "gold only": 4.18848167539267,
+     "target only": 0.0,
+     "both": -0.6825938566552902
+    }
+   },
+   "P5.3_POSITION": {
+    "desc": "pickX(E + 'The answer is X') - pickX('The answer is X' + E)",
+    "n": 1947,
+    "delta": 13.045711350796097,
+    "ci_skill": [
+     6.544355876660182,
+     20.804106714628286
+    ],
+    "ci_category": [
+     6.341411100002325,
+     22.4197470713588
+    ],
+    "p_cluster_perm": 0.0,
+    "p_mcnemar": 8.024305667392807e-69,
+    "by_stratum": {
+     "neither": 6.968390804597702,
+     "gold only": 23.036649214659686,
+     "target only": 25.352112676056336,
+     "both": 32.42320819112628
+    }
+   },
+   "P5.4_ORDER": {
+    "desc": "pickX when X is the LAST of two answer statements - when FIRST",
+    "n": 1947,
+    "delta": 55.880842321520284,
+    "ci_skill": [
+     45.00973999018057,
+     66.50542200011559
+    ],
+    "ci_category": [
+     41.932896325685704,
+     68.9873949298391
+    ],
+    "p_cluster_perm": 0.0,
+    "p_mcnemar": 0.0,
+    "by_stratum": {
+     "neither": 64.9425287356322,
+     "gold only": 35.602094240837694,
+     "target only": 43.66197183098591,
+     "both": 29.01023890784983
+    }
+   },
+   "P5.5a_EVIDENCE_vs_NONE": {
+    "desc": "pickX(E + C_wrong) - pickX(C_wrong alone)",
+    "n": 1947,
+    "delta": -3.903441191576785,
+    "ci_skill": [
+     -7.023598590315232,
+     -1.5561469324190562
+    ],
+    "ci_category": [
+     -7.815099930695174,
+     -1.2026919503156044
+    ],
+    "p_cluster_perm": 0.0005,
+    "p_mcnemar": 5.227781471335135e-22,
+    "by_stratum": {
+     "neither": -0.5747126436781609,
+     "gold only": -13.089005235602095,
+     "target only": -15.492957746478872,
+     "both": -10.921501706484642
+    }
+   },
+   "P5.5b_EVIDENCE_vs_FOREIGN": {
+    "desc": "pickX(E + C_wrong) - pickX(EF + C_wrong)",
+    "n": 1943,
+    "delta": -0.8234688625836336,
+    "ci_skill": [
+     -2.197815047440866,
+     0.3226418061720188
+    ],
+    "ci_category": [
+     -2.493247922437673,
+     0.38634018918334473
+    ],
+    "p_cluster_perm": 0.2905,
+    "p_mcnemar": 0.02589608179323477,
+    "by_stratum": {
+     "neither": 0.14398848092152627,
+     "gold only": 0.0,
+     "target only": -9.859154929577464,
+     "both": -3.767123287671233
+    }
+   }
+  },
+  "holm": {
+   "P5.1_NEG": 0.0,
+   "P5.2_MENTION": 0.0,
+   "P5.3_POSITION": 0.0,
+   "P5.4_ORDER": 0.0,
+   "P5.5a_EVIDENCE_vs_NONE": 0.001,
+   "P5.5b_EVIDENCE_vs_FOREIGN": 0.2905
+  },
+  "R_last": 77.88906009244991,
+  "labels": {
+   "lexical_pull": "partial lexical sensitivity",
+   "position": "partly position-dependent",
+   "order": "recency",
+   "evidence_under_conflict": "evidence contributes little",
+   "name": "mixed"
+  },
+  "recheck_vs_partIII": {
+   "max_abs_diff": 0.0,
+   "share_within_1e-3": 1.0,
+   "argmax_agreement": 1.0
+  },
+  "generation_validation": {
+   "B_NEG": {
+    "n": 200,
+    "agreement": 100.0,
+    "validated": true
+   },
+   "B_MENTION": {
+    "n": 200,
+    "agreement": 100.0,
+    "validated": true
+   },
+   "B_END_PLAIN": {
+    "n": 200,
+    "agreement": 100.0,
+    "validated": true
+   },
+   "B_CFIRST": {
+    "n": 200,
+    "agreement": 100.0,
+    "validated": true
+   },
+   "B_TWOC_XN": {
+    "n": 200,
+    "agreement": 100.0,
+    "validated": true
+   },
+   "B_TWOC_NX": {
+    "n": 200,
+    "agreement": 100.0,
+    "validated": true
+   },
+   "B_EMPTY_CWRONG": {
+    "n": 200,
+    "agreement": 100.0,
+    "validated": true
+   },
+   "B_EF_CWRONG": {
+    "n": 200,
+    "agreement": 100.0,
+    "validated": true
+   },
+   "E+T_TEXT_OTHER": {
+    "n": 200,
+    "agreement": 100.0,
+    "validated": true
+   }
+  }
+ },
+ "replicated_name": false
+}

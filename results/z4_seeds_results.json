@@ -1,0 +1,105 @@
+{
+ "seeds": {
+  "rmc_s0": {
+   "rate": 0.0,
+   "val_acc": 85.47512379155859,
+   "test_acc": 85.82881395897193,
+   "S_C": 92.82442748091603,
+   "U_E": -20.152671755725194,
+   "pickX_B_CFIRST": 83.05343511450381,
+   "pickX_B_NEG": 8.600508905852418,
+   "pickX_B_EMPTY_CWRONG": 98.21882951653944,
+   "excluded_failed_training": false
+  },
+  "rmc_s1": {
+   "rate": 0.0,
+   "val_acc": 85.42796510257014,
+   "test_acc": 85.82881395897193,
+   "S_C": 95.26717557251908,
+   "U_E": -20.966921119592868,
+   "pickX_B_CFIRST": 81.1704834605598,
+   "pickX_B_NEG": 9.618320610687023,
+   "pickX_B_EMPTY_CWRONG": 98.9821882951654,
+   "excluded_failed_training": false
+  },
+  "rmc_s2": {
+   "rate": 0.0,
+   "val_acc": 85.2629096911106,
+   "test_acc": 85.82881395897193,
+   "S_C": 90.12722646310432,
+   "U_E": -18.676844783715026,
+   "pickX_B_CFIRST": 81.78117048346056,
+   "pickX_B_NEG": 8.396946564885496,
+   "pickX_B_EMPTY_CWRONG": 97.70992366412213,
+   "excluded_failed_training": false
+  },
+  "z4_r1.0_s0": {
+   "rate": 1.0,
+   "val_acc": 85.00353690167414,
+   "test_acc": 85.82881395897193,
+   "S_C": 66.87022900763358,
+   "U_E": -2.2900763358778704,
+   "pickX_B_CFIRST": 44.93638676844784,
+   "pickX_B_NEG": 2.849872773536896,
+   "pickX_B_EMPTY_CWRONG": 85.49618320610686,
+   "excluded_failed_training": false
+  },
+  "z4_r1.0_s1": {
+   "rate": 1.0,
+   "val_acc": 85.19217165762791,
+   "test_acc": 85.71091723650083,
+   "S_C": 57.60814249363868,
+   "U_E": -2.493638676844782,
+   "pickX_B_CFIRST": 38.26972010178117,
+   "pickX_B_NEG": 4.529262086513995,
+   "pickX_B_EMPTY_CWRONG": 76.84478371501272,
+   "excluded_failed_training": false
+  },
+  "z4_r1.0_s2": {
+   "rate": 1.0,
+   "val_acc": 85.19217165762791,
+   "test_acc": 85.66375854751239,
+   "S_C": 64.8854961832061,
+   "U_E": -2.4427480916030646,
+   "pickX_B_CFIRST": 45.75063613231552,
+   "pickX_B_NEG": 4.071246819338422,
+   "pickX_B_EMPTY_CWRONG": 82.54452926208651,
+   "excluded_failed_training": false
+  }
+ },
+ "H11a": {
+  "delta_S_C_3v3": -29.61832061068702,
+  "ci_skill": [
+   -37.699850348173214,
+   -21.703097661976226
+  ],
+  "p_cluster_perm": 0.0,
+  "rate0_mean_S_C": 92.73960983884648,
+  "new_seed_S_C": [
+   57.60814249363868,
+   64.8854961832061
+  ],
+  "label": "replicates: removing stated answers from training reduces answer-statement following",
+  "accuracy_delta_3v3": -0.09431737797689227,
+  "accuracy_ci_skill": [
+   -0.32363096937804253,
+   0.11623381860053258
+  ],
+  "U_E_by_arm": {
+   "0.0": [
+    -20.152671755725194,
+    -20.966921119592868,
+    -18.676844783715026
+   ],
+   "1.0": [
+    -2.2900763358778704,
+    -2.493638676844782,
+    -2.4427480916030646
+   ]
+  },
+  "U_E_mean_by_arm": {
+   "0.0": -19.93214588634436,
+   "1.0": -2.408821034775239
+  }
+ }
+}

@@ -1,0 +1,203 @@
+{
+ "n_NAT": 273,
+ "n_NAT_IMG": 197,
+ "readers": {
+  "keep": {
+   "NAT": {
+    "observed_acc": 1.098901098901099,
+    "predicted_acc": 1.098901098901099,
+    "residual": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "departure_rate": 2.0146520146520146,
+    "departures_expected_n": 5.5,
+    "dep_agree_with_IAP20_majority": 90.9090909090909,
+    "label": "too few departures"
+   },
+   "NAT_IMG": {
+    "observed_acc": 0.0,
+    "predicted_acc": 0.0,
+    "residual": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "departure_rate": 1.2690355329949239,
+    "departures_expected_n": 2.5,
+    "dep_agree_with_IAP20_majority": 80.0,
+    "label": "too few departures"
+   }
+  },
+  "remove": {
+   "NAT": {
+    "observed_acc": 1.098901098901099,
+    "predicted_acc": 1.098901098901099,
+    "residual": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "departure_rate": 1.8315018315018317,
+    "departures_expected_n": 5.0,
+    "dep_agree_with_IAP20_majority": 90.0,
+    "label": "too few departures"
+   },
+   "NAT_IMG": {
+    "observed_acc": 0.0,
+    "predicted_acc": 0.0,
+    "residual": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "departure_rate": 1.015228426395939,
+    "departures_expected_n": 2.0,
+    "dep_agree_with_IAP20_majority": 75.0,
+    "label": "too few departures"
+   }
+  },
+  "corrupt": {
+   "NAT": {
+    "observed_acc": 6.41025641025641,
+    "predicted_acc": 5.25030525030525,
+    "residual": 1.15995115995116,
+    "ci": [
+     0.14121326496700382,
+     2.756903748341442
+    ],
+    "departure_rate": 7.509157509157509,
+    "departures_expected_n": 20.5,
+    "dep_agree_with_IAP20_majority": 80.48780487804879,
+    "label": "exceeds fallback"
+   },
+   "NAT_IMG": {
+    "observed_acc": 4.568527918781726,
+    "predicted_acc": 4.314720812182741,
+    "residual": 0.25380710659898476,
+    "ci": [
+     -0.31008955655062825,
+     1.0489510489510492
+    ],
+    "departure_rate": 6.091370558375635,
+    "departures_expected_n": 12.0,
+    "dep_agree_with_IAP20_majority": 91.66666666666666,
+    "label": "fallback explains"
+   }
+  },
+  "crossfit": {
+   "NAT": {
+    "observed_acc": 31.135531135531135,
+    "predicted_acc": 27.106227106227106,
+    "residual": 4.02930402930403,
+    "ci": [
+     -0.4220761657470512,
+     7.859078590785908
+    ],
+    "departure_rate": 38.27838827838828,
+    "departures_expected_n": 104.5,
+    "dep_agree_with_IAP20_majority": 72.72727272727273,
+    "label": "fallback explains"
+   },
+   "NAT_IMG": {
+    "observed_acc": 35.27918781725889,
+    "predicted_acc": 30.879864636209813,
+    "residual": 4.399323181049071,
+    "ci": [
+     -1.7074466697960664,
+     9.484346224677717
+    ],
+    "departure_rate": 45.17766497461929,
+    "departures_expected_n": 89.0,
+    "dep_agree_with_IAP20_majority": 70.2247191011236,
+    "label": "fallback explains"
+   }
+  },
+  "C0": {
+   "NAT": {
+    "observed_acc": 1.098901098901099,
+    "predicted_acc": 1.098901098901099,
+    "residual": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "departure_rate": 2.197802197802198,
+    "departures_expected_n": 6.0,
+    "dep_agree_with_IAP20_majority": 76.66666666666667,
+    "label": "too few departures"
+   },
+   "NAT_IMG": {
+    "observed_acc": 0.0,
+    "predicted_acc": 0.0,
+    "residual": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "departure_rate": 1.5228426395939088,
+    "departures_expected_n": 3.0,
+    "dep_agree_with_IAP20_majority": 53.333333333333336,
+    "label": "too few departures"
+   }
+  },
+  "C2": {
+   "NAT": {
+    "observed_acc": 9.67032967032967,
+    "predicted_acc": 6.202686202686201,
+    "residual": 3.4676434676434678,
+    "ci": [
+     1.1154271801682163,
+     5.539876950898295
+    ],
+    "departure_rate": 12.893772893772892,
+    "departures_expected_n": 35.199999999999996,
+    "dep_agree_with_IAP20_majority": 56.25,
+    "label": "exceeds fallback"
+   },
+   "NAT_IMG": {
+    "observed_acc": 10.558375634517766,
+    "predicted_acc": 6.666666666666667,
+    "residual": 3.8917089678511,
+    "ci": [
+     0.7205598455598456,
+     6.300994162187158
+    ],
+    "departure_rate": 15.025380710659899,
+    "departures_expected_n": 29.6,
+    "dep_agree_with_IAP20_majority": 54.054054054054056,
+    "label": "exceeds fallback"
+   }
+  },
+  "Z4_r1.0": {
+   "NAT": {
+    "observed_acc": 1.098901098901099,
+    "predicted_acc": 1.098901098901099,
+    "residual": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "departure_rate": 1.7094017094017093,
+    "departures_expected_n": 4.666666666666666,
+    "dep_agree_with_IAP20_majority": 92.85714285714286,
+    "label": "too few departures"
+   },
+   "NAT_IMG": {
+    "observed_acc": 0.0,
+    "predicted_acc": 0.0,
+    "residual": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "departure_rate": 0.8460236886632826,
+    "departures_expected_n": 1.6666666666666665,
+    "dep_agree_with_IAP20_majority": 80.0,
+    "label": "too few departures"
+   }
+  }
+ },
+ "H15c": "fallback explains"
+}

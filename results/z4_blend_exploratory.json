@@ -1,0 +1,33 @@
+{
+ "rmc_s0": {
+  "agree_with_mmcot": 0.9809007309596793,
+  "blend_w": 0.4,
+  "blend_delta": -0.02357934449422306,
+  "ci_skill": [
+   -0.21433476671782603,
+   0.16511528606083603
+  ],
+  "p": 1.0
+ },
+ "z4_r0.5_s0": {
+  "agree_with_mmcot": 0.980664937514737,
+  "blend_w": 0.0,
+  "blend_delta": 0.0,
+  "ci_skill": [
+   0.0,
+   0.0
+  ],
+  "p": 1.0
+ },
+ "z4_r1.0_s0": {
+  "agree_with_mmcot": 0.9820796981843904,
+  "blend_w": 0.0,
+  "blend_delta": 0.0,
+  "ci_skill": [
+   0.0,
+   0.0
+  ],
+  "p": 1.0
+ },
+ "label": "reduced dependence alone does not create a second opinion"
+}

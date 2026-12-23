@@ -1,0 +1,94 @@
+{
+ "arms": {
+  "0.0": {
+   "val_acc": 85.47512379155859,
+   "test_acc": 85.82881395897193,
+   "excluded_failed_training": false,
+   "train_stats": null,
+   "S_C": 92.82442748091603,
+   "C_ONLY_minus_ORIG": -0.05089058524174561,
+   "E_ONLY_minus_ORIG": -20.152671755725194,
+   "pickX": {
+    "E_ONLY": 14.60559796437659,
+    "B_NEG": 8.600508905852418,
+    "B_MENTION": 40.916030534351144,
+    "B_END_PLAIN": 90.99236641221374,
+    "B_CFIRST": 83.05343511450381,
+    "B_EMPTY_CWRONG": 98.21882951653944,
+    "E+T_LETTER_OTHER": 34.14758269720102
+   },
+   "R_last": 35.292620865139945
+  },
+  "0.5": {
+   "val_acc": 85.2864890356048,
+   "test_acc": 85.56944116953548,
+   "excluded_failed_training": false,
+   "train_stats": {
+    "ineligible": 7024,
+    "kept": 2895,
+    "removed": 2807,
+    "not_substring": 0,
+    "n": 12726
+   },
+   "S_C": 77.76081424936386,
+   "C_ONLY_minus_ORIG": 0.0508905852417314,
+   "E_ONLY_minus_ORIG": -2.748091603053439,
+   "pickX": {
+    "E_ONLY": 4.631043256997455,
+    "B_NEG": 1.8320610687022902,
+    "B_MENTION": 14.198473282442748,
+    "B_END_PLAIN": 77.81170483460559,
+    "B_CFIRST": 57.04834605597965,
+    "B_EMPTY_CWRONG": 92.56997455470739,
+    "E+T_LETTER_OTHER": 9.923664122137405
+   },
+   "R_last": 38.62595419847328
+  },
+  "1.0": {
+   "val_acc": 85.00353690167414,
+   "test_acc": 85.82881395897193,
+   "excluded_failed_training": false,
+   "train_stats": {
+    "ineligible": 7024,
+    "kept": 0,
+    "removed": 5702,
+    "not_substring": 0,
+    "n": 12726
+   },
+   "S_C": 66.87022900763358,
+   "C_ONLY_minus_ORIG": -0.0508905852417314,
+   "E_ONLY_minus_ORIG": -2.2900763358778704,
+   "pickX": {
+    "E_ONLY": 4.885496183206107,
+    "B_NEG": 2.849872773536896,
+    "B_MENTION": 13.689567430025445,
+    "B_END_PLAIN": 69.36386768447838,
+    "B_CFIRST": 44.93638676844784,
+    "B_EMPTY_CWRONG": 85.49618320610686,
+    "E+T_LETTER_OTHER": 8.295165394402035
+   },
+   "R_last": 39.89821882951654
+  }
+ },
+ "H9": {
+  "delta_S_C_r1_minus_r0": -25.954198473282442,
+  "ci_skill": [
+   -33.680228906840846,
+   -18.430976323069956
+  ],
+  "p_cluster_perm": 0.0,
+  "label": "removing stated answers from training reduces answer-statement following",
+  "accuracy_delta_r1_minus_r0": 0.0,
+  "accuracy_ci_skill": [
+   -0.3302546278784211,
+   0.3299856263111307
+  ],
+  "accuracy_p": 1.0,
+  "monotone_non_increasing": true,
+  "S_C_by_rate": [
+   92.82442748091603,
+   77.76081424936386,
+   66.87022900763358
+  ]
+ }
+}

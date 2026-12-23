@@ -1,0 +1,95 @@
+{
+ "train_truncation_rate": 0.15770862800565771,
+ "partI": {
+  "H1 gold lecture + generated solution": {
+   "n": 4241,
+   "delta": 0.21221410044800754,
+   "ci_skill": [
+    -0.2938637766840047,
+    0.6864455124454893
+   ],
+   "p_cluster_perm": 0.4793
+  },
+  "H2a retrieved lecture": {
+   "n": 4241,
+   "delta": 0.04715868898844612,
+   "ci_skill": [
+    -0.48889203515438506,
+    0.5341099805539438
+   ],
+   "p_cluster_perm": 0.935
+  },
+  "H2b relevant vs other-subject lecture": {
+   "n": 4241,
+   "delta": 1.886347559537845,
+   "ci_skill": [
+    1.0050163199173436,
+    2.845279429751478
+   ],
+   "p_cluster_perm": 0.0
+  },
+  "H2c relevant vs shuffled lecture": {
+   "n": 4241,
+   "delta": 0.21221410044800754,
+   "ci_skill": [
+    -0.022377248155754786,
+    0.45882570369523124
+   ],
+   "p_cluster_perm": 0.1072
+  },
+  "oracle gold solution, no lecture": {
+   "n": 4241,
+   "delta": 12.992218816316905,
+   "ci_skill": [
+    9.596404480382464,
+    16.691715298804542
+   ],
+   "p_cluster_perm": 0.0
+  },
+  "image blank (image questions)": {
+   "n": 2178,
+   "delta": -0.18365472910927455,
+   "ci_skill": [
+    -0.42919838211995404,
+    0.0
+   ],
+   "p_cluster_perm": 0.2188
+  },
+  "image swap (image questions)": {
+   "n": 2178,
+   "delta": -0.13774104683195593,
+   "ci_skill": [
+    -0.3719404601173687,
+    0.049360782625082596
+   ],
+   "p_cluster_perm": 0.3778
+  },
+  "H5 C2 vs C0": {
+   "n": 4241,
+   "delta": -0.09431737797689224,
+   "ci_skill": [
+    -0.863386647254516,
+    0.6314469607661355
+   ],
+   "p_cluster_perm": 0.8829
+  }
+ },
+ "partII_Q4": {
+  "aurc_pm": 0.07860693812378415,
+  "aurc_own": 0.12124553011336496,
+  "diff_ci_skill": [
+   -0.05666018390871463,
+   -0.02749410929625014
+  ]
+ },
+ "partIV_abstention": {
+  "aurc_blend_rank": 0.027338392557688527,
+  "aurc_own": 0.12124553011336496,
+  "acc80_blend_rank": 95.19599174771588,
+  "acc80_own": 87.3268493958149,
+  "diff_ci_skill": [
+   -0.1219099861241346,
+   -0.06647779136749299
+  ]
+ }
+}

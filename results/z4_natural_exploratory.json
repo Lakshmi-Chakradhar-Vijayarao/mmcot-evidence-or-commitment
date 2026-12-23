@@ -1,0 +1,61 @@
+{
+ "n_natural": 273,
+ "n_evidence_gold": 46,
+ "evidence->gold": {
+  "rate 0 (RMC s0)": {
+   "follow_wrong_commitment": 93.47826086956522,
+   "acc": 6.521739130434782
+  },
+  "rate 0.5": {
+   "follow_wrong_commitment": 93.47826086956522,
+   "acc": 6.521739130434782
+  },
+  "rate 1.0": {
+   "follow_wrong_commitment": 93.47826086956522,
+   "acc": 6.521739130434782
+  },
+  "acc_delta_r1_minus_r0": {
+   "delta": 0.0,
+   "ci_skill": [
+    0.0,
+    0.0
+   ],
+   "p": 1.0
+  }
+ },
+ "all natural conflicts": {
+  "rate 0 (RMC s0)": {
+   "follow_wrong_commitment": 98.16849816849816,
+   "acc": 1.098901098901099
+  },
+  "rate 0.5": {
+   "follow_wrong_commitment": 97.8021978021978,
+   "acc": 1.098901098901099
+  },
+  "rate 1.0": {
+   "follow_wrong_commitment": 98.53479853479854,
+   "acc": 1.098901098901099
+  },
+  "acc_delta_r1_minus_r0": {
+   "delta": 0.0,
+   "ci_skill": [
+    0.0,
+    0.0
+   ],
+   "p": 1.0
+  }
+ },
+ "F, committed correct": {
+  "rate 0 (RMC s0)": 99.94089834515366,
+  "rate 0.5": 99.64539007092199,
+  "rate 1.0": 99.70449172576832,
+  "n": 1692
+ },
+ "outside F": {
+  "rate 0 (RMC s0)": 85.50087873462215,
+  "rate 0.5": 85.23725834797891,
+  "rate 1.0": 85.67662565905097,
+  "n": 2276
+ },
+ "label": "no detectable practical gain on natural conflicts"
+}

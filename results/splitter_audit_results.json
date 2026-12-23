@@ -1,0 +1,18 @@
+{
+ "items": 100,
+ "all items": {
+  "n": 100,
+  "agreement": 1.0,
+  "kappa": 1.0
+ },
+ "multi-sentence items": {
+  "n": 74,
+  "agreement": 1.0,
+  "kappa": 1.0
+ },
+ "sentence-level (binary)": {
+  "n": 377,
+  "agreement": 1.0,
+  "kappa": 1.0
+ }
+}

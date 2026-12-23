@@ -1,0 +1,11 @@
+# GPU notebooks for the MM-CoT parts (I-VI). Tested on Kaggle: Python 3.13, torch from the image, 2x T4.
+# The setup cell of every notebook installs these and relaxes transformers' tokenizers pin
+# (tokenizers<0.14 cannot be built on Python 3.13; outputs verified identical to the released predictions).
+transformers==4.30.2   # install with --no-deps
+huggingface_hub==0.16.4
+sentencepiece
+safetensors
+regex
+tokenizers
+tqdm
+# plus the official repo (cloned by the notebooks): https://github.com/amazon-science/mm-cot

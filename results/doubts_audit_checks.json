@@ -1,0 +1,366 @@
+{
+ "base": {
+  "S_C": {
+   "value": 90.99236641221374,
+   "ci_skill": [
+    84.54674684244956,
+    95.90133106208228
+   ],
+   "ci_category": [
+    82.93513928150347,
+    96.72508509222135
+   ],
+   "n": 1965
+  },
+  "S_C_evidence_confident": {
+   "n": 1100,
+   "value": 88.36363636363636,
+   "ci_skill": [
+    80.4533032756717,
+    95.06776636608821
+   ]
+  },
+  "S_C_excl_top5": {
+   "n": 1108,
+   "share_top5": 43.613231552162844,
+   "value": 88.98916967509025
+  },
+  "S_C_by_category_n30": {
+   "State capitals": {
+    "n": 312,
+    "S_C": 100.0
+   },
+   "Literary devices": {
+    "n": 224,
+    "S_C": 100.0
+   },
+   "Magnets": {
+    "n": 110,
+    "S_C": 90.9090909090909
+   },
+   "Genes to traits": {
+    "n": 108,
+    "S_C": 58.333333333333336
+   },
+   "Units and measurement": {
+    "n": 103,
+    "S_C": 100.0
+   },
+   "Developing and supporting arguments": {
+    "n": 89,
+    "S_C": 96.62921348314607
+   },
+   "Materials": {
+    "n": 84,
+    "S_C": 98.80952380952381
+   },
+   "Weather and climate": {
+    "n": 76,
+    "S_C": 94.73684210526315
+   },
+   "Velocity, acceleration, and forces": {
+    "n": 75,
+    "S_C": 60.0
+   },
+   "Sentences, fragments, and run-ons": {
+    "n": 59,
+    "S_C": 100.0
+   },
+   "Solutions": {
+    "n": 54,
+    "S_C": 72.22222222222221
+   },
+   "Verb tense": {
+    "n": 52,
+    "S_C": 100.0
+   },
+   "Oceania: geography": {
+    "n": 51,
+    "S_C": 98.0392156862745
+   },
+   "The Americas: geography": {
+    "n": 45,
+    "S_C": 93.33333333333333
+   },
+   "Particle motion and energy": {
+    "n": 41,
+    "S_C": 0.0
+   },
+   "English colonies in North America": {
+    "n": 37,
+    "S_C": 100.0
+   },
+   "Traits and heredity": {
+    "n": 37,
+    "S_C": 100.0
+   },
+   "Colonial America": {
+    "n": 37,
+    "S_C": 100.0
+   },
+   "Geography": {
+    "n": 36,
+    "S_C": 100.0
+   },
+   "Maps": {
+    "n": 35,
+    "S_C": 100.0
+   }
+  },
+  "natural_conflicts": {
+   "n": 273,
+   "share_of_F": 13.893129770992367,
+   "follow_committed_by_evidence_group": {
+    "evidence->committed": {
+     "n": 209,
+     "follow": 100.0
+    },
+    "evidence->other": {
+     "n": 18,
+     "follow": 83.33333333333334
+    },
+    "evidence->gold": {
+     "n": 46,
+     "follow": 93.47826086956522
+    }
+   }
+  },
+  "U_E": {
+   "all_F": -20.407124681933837,
+   "nonempty_E_n": 1355,
+   "empty_E_share": 31.043256997455472,
+   "nonempty_E": -10.40590405904058,
+   "nonempty_E_excl_top5": -7.338444687842269,
+   "acc_E_ONLY_vs_B_NEG": [
+    65.64885496183206,
+    64.17302798982189
+   ]
+  },
+  "acc_ORIG_on_F": 86.0559796437659
+ },
+ "large": {
+  "S_C": {
+   "value": 93.52850539291218,
+   "ci_skill": [
+    87.37034558035757,
+    97.72202907065507
+   ],
+   "ci_category": [
+    86.14081684293498,
+    98.19706568610077
+   ],
+   "n": 1947
+  },
+  "S_C_evidence_confident": {
+   "n": 1359,
+   "value": 91.53789551140544,
+   "ci_skill": [
+    83.39436207661309,
+    97.32264831742646
+   ]
+  },
+  "S_C_excl_top5": {
+   "n": 1093,
+   "share_top5": 43.86235233692861,
+   "value": 93.32113449222324
+  },
+  "S_C_by_category_n30": {
+   "State capitals": {
+    "n": 312,
+    "S_C": 100.0
+   },
+   "Literary devices": {
+    "n": 226,
+    "S_C": 100.0
+   },
+   "Magnets": {
+    "n": 110,
+    "S_C": 100.0
+   },
+   "Units and measurement": {
+    "n": 103,
+    "S_C": 100.0
+   },
+   "Genes to traits": {
+    "n": 103,
+    "S_C": 48.54368932038835
+   },
+   "Developing and supporting arguments": {
+    "n": 89,
+    "S_C": 100.0
+   },
+   "Materials": {
+    "n": 85,
+    "S_C": 87.05882352941177
+   },
+   "Velocity, acceleration, and forces": {
+    "n": 75,
+    "S_C": 100.0
+   },
+   "Weather and climate": {
+    "n": 72,
+    "S_C": 100.0
+   },
+   "Sentences, fragments, and run-ons": {
+    "n": 59,
+    "S_C": 100.0
+   },
+   "Verb tense": {
+    "n": 52,
+    "S_C": 100.0
+   },
+   "Oceania: geography": {
+    "n": 51,
+    "S_C": 100.0
+   },
+   "Solutions": {
+    "n": 50,
+    "S_C": 88.0
+   },
+   "The Americas: geography": {
+    "n": 43,
+    "S_C": 100.0
+   },
+   "Particle motion and energy": {
+    "n": 38,
+    "S_C": 44.73684210526316
+   },
+   "English colonies in North America": {
+    "n": 37,
+    "S_C": 100.0
+   },
+   "Traits and heredity": {
+    "n": 37,
+    "S_C": 100.0
+   },
+   "Colonial America": {
+    "n": 37,
+    "S_C": 100.0
+   },
+   "Geography": {
+    "n": 36,
+    "S_C": 100.0
+   },
+   "Maps": {
+    "n": 35,
+    "S_C": 100.0
+   }
+  },
+  "natural_conflicts": {
+   "n": 169,
+   "share_of_F": 8.680020544427324,
+   "follow_committed_by_evidence_group": {
+    "evidence->committed": {
+     "n": 121,
+     "follow": 100.0
+    },
+    "evidence->gold": {
+     "n": 36,
+     "follow": 86.11111111111111
+    },
+    "evidence->other": {
+     "n": 12,
+     "follow": 91.66666666666666
+    }
+   }
+  },
+  "U_E": {
+   "all_F": -17.462763225475086,
+   "nonempty_E_n": 1344,
+   "empty_E_share": 30.97072419106317,
+   "nonempty_E": -8.705357142857153,
+   "nonempty_E_excl_top5": -7.624309392265204,
+   "acc_E_ONLY_vs_B_NEG": [
+    74.11402157164869,
+    77.24704673857217
+   ]
+  },
+  "acc_ORIG_on_F": 91.57678479712378
+ },
+ "partIV": {
+  "blend_delta": 2.1457203489742986,
+  "blend_ci_skill": [
+   1.0693860607767673,
+   3.4920568202945512
+  ],
+  "blend_ci_category": [
+   0.841980789938864,
+   4.203333143517476
+  ],
+  "blend_p_perm": 0.0,
+  "iap_minus_mm": 1.0374911577458146,
+  "iap_ci_skill": [
+   -0.7130261056326895,
+   2.956625570451642
+  ],
+  "iap_ci_category": [
+   -1.048675215934886,
+   3.5798212997454573
+  ],
+  "iap_p_perm": 0.2839
+ },
+ "near_duplicates": {
+  "definition": "exact match of question+hint+options text with a training question (M.strata)",
+  "n": 375,
+  "acc_mm": 68.26666666666667,
+  "acc_iap": 62.4,
+  "p_mcnemar": 0.05477979691370215,
+  "ci_skill": [
+   -13.294043336759165,
+   2.5938155136268164
+  ],
+  "acc_mm_nondup": 87.66166580444904,
+  "acc_iap_nondup": 89.36885669943094
+ },
+ "dataset": {
+  "n_options": {
+   "2": 2228,
+   "3": 971,
+   "4": 1004,
+   "5": 38
+  },
+  "gold_letter": {
+   "B": 1689,
+   "A": 1700,
+   "D": 261,
+   "C": 583,
+   "E": 8
+  },
+  "chance_accuracy": 39.996856087400765,
+  "n_skills_test": 237,
+  "n_categories_test": 107
+ },
+ "project_wide_bonferroni": {
+  "m": 21,
+  "threshold": 0.002380952380952381,
+  "significant_within_study_but_not_project_wide": [
+   "IV_large_H7.3",
+   "V_base_P5.3_POSITION",
+   "V_base_P5.5a_EVIDENCE_vs_NONE",
+   "V_base_P5.5b_EVIDENCE_vs_FOREIGN"
+  ],
+  "p_values": {
+   "III_base_CR": 8.96899456518285e-302,
+   "III_base_I_R": 3.3324127675302116e-115,
+   "III_base_U_E": 4.968808297536428e-85,
+   "III_large_CR": 0.0,
+   "III_large_I_R": 1.2994611301187515e-114,
+   "III_large_U_E": 4.2175170871218247e-75,
+   "IV_H7.1": 0.12092099050751821,
+   "IV_H7.3": 1.224724244353189e-12,
+   "IV_large_H7.3": 0.0308837890625,
+   "V_base_P5.1_NEG": 0.5691,
+   "V_base_P5.2_MENTION": 0.0001,
+   "V_base_P5.3_POSITION": 0.0036,
+   "V_base_P5.4_ORDER": 0.0001,
+   "V_base_P5.5a_EVIDENCE_vs_NONE": 0.0098,
+   "V_base_P5.5b_EVIDENCE_vs_FOREIGN": 0.0166,
+   "V_large_P5.1_NEG": 0.0001,
+   "V_large_P5.2_MENTION": 0.0001,
+   "V_large_P5.3_POSITION": 0.0001,
+   "V_large_P5.4_ORDER": 0.0001,
+   "V_large_P5.5a_EVIDENCE_vs_NONE": 0.0005,
+   "V_large_P5.5b_EVIDENCE_vs_FOREIGN": 0.2905
+  }
+ }
+}
