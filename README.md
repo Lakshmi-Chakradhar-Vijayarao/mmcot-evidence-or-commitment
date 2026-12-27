@@ -2,7 +2,7 @@
 
 Code, pre-registrations, per-question outputs and analysis scripts for:
 
-> Lakshmi Chakradhar Vijayarao. *Evidence or Commitment? Two-Stage Multimodal Chain-of-Thought Learns to Copy the Stated Answer, and Training Teaches Only Question-Only Recovery.* Preprint, 2026. DOI: (added when posted)
+> Lakshmi Chakradhar Vijayarao. *Evidence or Commitment? Two-Stage Multimodal Chain-of-Thought Learns to Copy the Stated Answer, and Training Yields No Recovery Beyond Question-Only.* Preprint, 2026. DOI: [10.5281/zenodo.25671560](https://doi.org/10.5281/zenodo.25671560)
 
 The paper studies the released checkpoints of *Multimodal Chain-of-Thought Reasoning in Language Models* (Zhang et al., TMLR 2024, [arXiv:2302.00923](https://arxiv.org/abs/2302.00923)) on ScienceQA, with a follow-up on M3CoT.
 

@@ -1,4 +1,4 @@
-# Evidence or Commitment? Two-Stage Multimodal Chain-of-Thought Learns to Copy the Stated Answer, and Training Teaches Only Question-Only Recovery
+# Evidence or Commitment? Two-Stage Multimodal Chain-of-Thought Learns to Copy the Stated Answer, and Training Yields No Recovery Beyond Question-Only
 
 *Lakshmi Chakradhar Vijayarao · lakshmichakradhar.v@gmail.com · December 2026*
 
@@ -9,7 +9,7 @@ We reproduce the released MM-CoT checkpoints exactly on ScienceQA: 85.95% (base)
 
 1. **The problem.** A factorial protocol edits the evidence and the commitment sentence of each rationale separately. The commitment sentence alone gives the full accuracy (86.1% vs 86.1%). A wrong stated option placed after the evidence is followed 91.0% (base) and 93.5% (large) of the time, and accuracy falls to 13.9% and 10.8%. The commitment is read as option text, not as a letter.
 2. **The cause.** The dependence is learned from the training rationales. A freshly trained answer stage reproduces it (92.7%). Deleting the stated-answer sentences from the training rationales lowers following from 92.8% to 66.9% at no accuracy cost, and over three seeds the change is −29.6 pp [−37.7, −21.7].
-3. **The bound.** Training the answer stage on natural wrong stated answers raises recovery on natural errors from 1.1% to 31.1%. The gain comes from exposure to wrong stated answers (+27.8 pp), not from the question set (−0.4) or the format (+1.3). The trained reader never beats the question-only frontier, on ScienceQA or on M3CoT, and blanking the image changes nothing. The recovery that training produces therefore fails the yardstick: it is question-only.
+3. **The bound.** Training the answer stage on natural wrong stated answers raises recovery on natural errors from 1.1% to 31.1%. The gain comes from exposure to wrong stated answers (+27.8 pp), not from the question set (−0.4) or the format (+1.3). The trained reader never beats the question-only frontier, on ScienceQA or on M3CoT, and blanking the image changes nothing. The recovery that training produces therefore fails the yardstick: it is no better than question-only recovery.
 4. **A scoped corollary.** An answer path that never reads the rationale, blended with the pipeline, adds +2.15 pp [1.56, 2.74] on ScienceQA, where rationales are mostly right. On M3CoT, where the stated option is wrong more often than right, the pre-registered blend is mixed (+1.04 pp, skill-clustered CI [−0.58, 4.96]). At large size the blend gain is +0.24 pp (n.s. after Holm correction).
 
 What remains open is whether any reader can be trained to beat the question-only frontier and use the image. We also document and fix a decoder-cache bug in the official code that makes rationale generation quadratic in length (Appendix D).
@@ -153,7 +153,7 @@ End-to-end VLMs are reported to often ignore rationale content when the image is
 - It also adds nothing as a blend partner: it agrees with MM-CoT on 98.2% of questions.
 - The dependence is therefore learned and reducible, but reducing it does not raise accuracy. Rationale quality does.
 
-## 5. Finding 2, the bound: training teaches question-only recovery (pre-registered, `PLAN_v10`, `PLAN_v13`–`PLAN_v18`)
+## 5. Finding 2, the bound: training yields no recovery beyond question-only (pre-registered, `PLAN_v10`, `PLAN_v13`–`PLAN_v18`)
 Section 4 shows the dependence is learned. Study 4 asks whether the answer stage can learn to override a *natural* wrong stated answer (one the stage-1 model actually produced), what drives that, and what limits it. Every result below was pre-registered unless it is marked exploratory. Statistics are skill-clustered throughout. Full entries are F-35 to F-44 in `docs/FINDINGS_REGISTER.md`; a one-page summary is in `docs/SYNTHESIS_F35_F43.md`.
 
 **Constructed conflicts do not transfer (`PLAN_v13` Part A).** Training on rationales whose stated answer was swapped to a wrong option is a known method (BCT, Chua et al., 2024; related to SCOTT). It cuts following on constructed conflicts from 94.1% to 11.6%, but on natural errors only from 98.0% to 92.5%; NAT accuracy rises from 1.1% to 6.4%. The gap between injected and natural errors has been reported for self-correction in language models (Phan et al., 2026); this is a replication in a trained answer stage, not a new claim.
