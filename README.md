@@ -34,7 +34,7 @@ The paper studies the released checkpoints of *Multimodal Chain-of-Thought Reaso
    - `problems.json` and `pid_splits.json` from the [ScienceQA repository](https://github.com/lupantech/ScienceQA) (`data/scienceqa/`);
    - `mmcot_base_rationale/predictions_ans_test.json` and `predictions_ans_eval.json`, the stage-1 predictions shipped inside `mm-cot-base-rationale.zip` at [huggingface.co/cooelf/mm-cot](https://huggingface.co/cooelf/mm-cot); the large-model equivalents are in `mm-cot-large-rationale.zip`;
    - `name_map.json` from `data/` in [amazon-science/mm-cot](https://github.com/amazon-science/mm-cot).
-3. For the M3CoT scripts (`p17_analysis.py`, `p18_analysis.py`, `p24_blend.py`), build `data_m3cot/m3cot_P.json` with `phase17.load` from the Hugging Face dataset `LightChen2333/M3CoT`, filtered as in `PLAN_v14.md`.
+3. For the M3CoT scripts (`p17_analysis.py`, `p17_blank_exploratory.py`, `p18_analysis.py`, `p24_blend.py`), build `data_m3cot/m3cot_P.json` with `phase17.load` from the Hugging Face dataset `LightChen2333/M3CoT`, filtered as in `PLAN_v14.md`.
 4. Run a script with the arguments in its docstring, for example:
 
 ```bash
